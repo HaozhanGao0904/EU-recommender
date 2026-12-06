@@ -1,4 +1,4 @@
-"""LEVEL-CI COPY of ope_baselines_90ci.py (full 7,571-item catalog, ads and picture posts included): identical estimates, plus a 90%
+"""Top-q OPE on the full 7,571-item catalog (ads and picture posts included): paired differences between rankers, a 90%
 user-cluster bootstrap percentile interval for each ranker's Top-q rate (same 500 draws), and the analysis frame for follow-ups.
 Outputs go to kuairand_full_catalog_baselines_v1/evaluation/with_level_ci/.
 

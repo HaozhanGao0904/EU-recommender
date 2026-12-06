@@ -66,12 +66,23 @@
 
 | vs | Full catalog: EU better / worse | Videos-only: EU better / worse |
 |---|---|---|
-| completion | 12 / 8 | n/a (videos-only run not included) |
-| D2Q | 16 / 1 | n/a (videos-only run not included) |
-| D2Q_watch | 16 / 4 | n/a (videos-only run not included) |
-| WTG | 19 / 2 | n/a (videos-only run not included) |
-| DVR | 23 / 0 | n/a (videos-only run not included) |
-| PDA | 12 / 5 | n/a (videos-only run not included) |
+| completion | 12 / 8 | 12 / 8 |
+| D2Q | 16 / 1 | 14 / 1 |
+| D2Q_watch | 16 / 4 | 16 / 3 |
+| WTG | 19 / 2 | 20 / 2 |
+| DVR | 23 / 0 | 24 / 0 |
+| PDA | 12 / 5 | 12 / 5 |
+
+#### Full catalog vs videos-only, six main outcomes (180 cells)
+
+Same significance status in 176 of 180 cells; point-estimate direction differs (after rounding) in 5 cells. Cells whose status differs:
+
+| Outcome | q | EU minus | Full catalog | Videos-only |
+|---|---|---|---|---|
+| like | 0.5% | − completion | +0.275 [+0.004, +0.490] (EU better) | +0.252 [-0.023, +0.490] (not significant) |
+| profile enter | 0.5% | − completion | +0.172 [-0.053, +0.402] (not significant) | +0.251 [+0.012, +0.487] (EU better) |
+| profile enter | 0.5% | − DVR | +0.195 [-0.066, +0.429] (not significant) | +0.253 [+0.003, +0.495] (EU better) |
+| profile enter | 10% | − D2Q_watch | -0.047 [-0.098, -0.001] (EU worse) | -0.046 [-0.098, +0.000] (not significant) |
 
 Event counts at Top 0.5% (like / hate): EU 34 / 1, completion 20 / 7, D2Q 29 / 6, D2Q_watch 23 / 4, WTG 28 / 8, DVR 30 / 4, PDA 27 / 6.
 

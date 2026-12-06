@@ -1,1 +1,0 @@
-{"kind": "script", "script": "${ROOT}/python_code_KuaiRand_full/text_author_features/build_raw_history_predictor_inputs.py", "args": ["--smoke", "300"]}

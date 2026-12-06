@@ -109,4 +109,3 @@ The new EU model must keep the `EURegressor` class and the 94-input contract.
 
 `topq_ope_local.py` reproduces the 13d point estimates exactly (60 of 60, differences around 1e-16) on the 13d rank file.
 
-`reference_nb05_cells/` holds plain-text copies of Notebook 05 cells, for reading only.

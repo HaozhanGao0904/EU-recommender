@@ -1,1 +1,0 @@
-{"kind": "script", "script": "${ROOT}/overnight_runner/chain.py", "args": ["rh_embed_launch", "rh_embed_collect", "rh_smoke"]}

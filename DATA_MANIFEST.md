@@ -1,6 +1,6 @@
 # Processed data: what is in the repo and what is not
 
-The repo ships the processed files that `paper/run_all.sh` needs (about 370 MB, tracked with Git LFS). The larger intermediate
+The repo ships the processed files that `paper/run_all.sh` needs (about 490 MB, tracked with Git LFS). The larger intermediate
 files of the full pipeline are listed below. They are rebuilt by the pipeline stages in the README, or can be copied into this
 repo with `python scripts/export_processed_data.py --source <folder holding processed_data_KuaiRand> --max-gb <budget>`.
 Paths under `overnight_runner/root/` belong to the expanded-sample shadow root (see README, stage 1). That folder is ignored by `.gitignore`; to upload exported folders from it, add them with `git add -f`.
@@ -44,7 +44,7 @@ Paths under `overnight_runner/root/` belong to the expanded-sample shadow root (
 | 0.19 | `processed_data_KuaiRand/kuairand_preperiod_completion_predictions_v1` | no |
 | 0.13 | `overnight_runner/root/processed_data_KuaiRand/kuairand_pretraining_mlp_session_partition_v2` | no |
 | 0.13 | `processed_data_KuaiRand/kuairand_video_upload_day_memmap_v1` | no |
-| 0.12 | `processed_data_KuaiRand/kuairand_eval_videos_only_v1` | no |
+| 0.12 | `processed_data_KuaiRand/kuairand_eval_videos_only_v1` | partly |
 | 0.12 | `processed_data_KuaiRand/kuairand_post_random_rank_predictions_v1` | no |
 | 0.11 | `processed_data_KuaiRand/kuairand_category_beliefs_apr08_21_lastk_v2` | no |
 | 0.08 | `processed_data_KuaiRand/kuairand_structural_eu_estimation_canonical_v2` | no |

@@ -27,27 +27,24 @@ pip install -r requirements.txt
 bash paper/run_all.sh                       # set PYTHON=python3 if `python` is not on PATH
 ```
 
-`paper/run_all.sh` regenerates every table and figure of the paper from the processed data in `processed_data_KuaiRand/`
-and compares the regenerated files with `results/reference/`. Expected output ends with
-`All regenerated outputs match the reported results.` (all comparisons are byte-identical), and the reduced-form step prints a
-maximum absolute difference of about 1e-15 from the stored coefficients.
+`paper/run_all.sh` regenerates every reported result from the processed data in `processed_data_KuaiRand/` and compares the
+regenerated files with `results/reference/`. Expected output ends with `All regenerated outputs match the reported results.`
+(all comparisons are byte-identical); the reduced-form steps also print the largest difference from the stored coefficients
+(about 1e-16) and from the stored panel summaries (0).
 
-If the raw KuaiRand-27K logs are placed in `KuaiRand-27K/data/` (see Data), the OPE step rebuilds its analysis frame from the
-ranker outputs and the raw log instead of loading the saved frame; the result is identical.
+If the raw KuaiRand-27K logs are placed in `KuaiRand-27K/data/` (see Data), the two OPE steps rebuild their analysis frames from
+the ranker outputs and the raw log instead of loading the saved frames; the result is identical.
 
 ## Which script produces which result
 
-| Paper result | Script | Output |
+| Result | Script | Output |
 |---|---|---|
-| Top-q rates of the 7 rankers, 9 outcomes, q = 0.5–10% (level tables, 90% intervals) | `evaluation/ope_baselines_levels_90ci.py`, `evaluation/make_ope_tables.py` | `results/tables/tables_bold_best.md` |
-| EU minus each method, paired 90% intervals (colored tables) | same | `results/tables/tables_eu_minus_method_colored.md` |
-| OPE curves (figure) | `paper/make_figures.py` | `results/figures/fig_ope_curves.{pdf,png}` |
-| Secondary outcomes (comment, forward, follow); event counts; mean duration of selected videos | `evaluation/full_catalog_doc_extras.py` | `results/tables/doc_extras.md` |
-| Completion rate within video-duration bins (Simpson's paradox), all 6 baselines | `evaluation/completion_by_duration_bins_full_all.py`, `evaluation/completion_by_duration_all_tables.py` | `results/tables/completion_by_duration.md` |
-| Completion gap at each baseline's duration mix (figure) | `paper/make_figures.py` | `results/figures/fig_completion_gap.{pdf,png}` |
-| Contextual-link coefficients (duration elasticity, position, hour of day, history features) | `paper/link2_coefficients.py` | `results/tables/link2_coefficients.md` |
-| LaTeX versions of the paper's tables (main-text Top-q table, appendix tables) | `paper/make_latex_tables.py` | `paper/latex_tables/*.tex` |
-| Reduced form: session return and same-day continued watching vs EU (joint regressions, within-R² comparisons) | `paper/reduced_form_from_panels.py` (estimation code in `python_code_KuaiRand_full/analyze_*.py`) | `results/reduced_form/new/` |
+| Top-q rates of the 7 rankers, 9 outcomes, q = 0.5–10%, with 90% intervals (full catalog) | `evaluation/ope_baselines_levels_90ci.py`, `evaluation/make_ope_tables.py` | `results/tables/tables_bold_best.md` |
+| EU minus each method, paired 90% intervals | same | `results/tables/tables_eu_minus_method_colored.md` |
+| Secondary outcomes (comment, forward, follow); significant cells per ranker; full catalog vs videos-only (same significance in 176 of 180 cells); mean duration within bins | `evaluation/full_catalog_doc_extras.py` | `results/tables/doc_extras.md` |
+| Videos-only catalog (robustness check: the 76 ads and 216 picture posts removed from the candidates) | `evaluation/ope_videos_only_catalog_levels_90ci.py` | `processed_data_KuaiRand/kuairand_eval_videos_only_v1/evaluation/with_level_ci/` |
+| Completion rate within video-duration bins, all 6 baselines; EU minus each baseline at the baseline's (or EU's) duration mix | `evaluation/completion_by_duration_bins_full_all.py`, `evaluation/completion_by_duration_all_tables.py` | `results/tables/completion_by_duration.md` (all numbers: `processed_data_KuaiRand/kuairand_full_catalog_baselines_v1/evaluation/with_level_ci/completion_by_duration_all/`) |
+| Reduced form: session return and same-day continued watching vs EU, new and old EU labels (joint regressions), with base rates and sample sizes | `paper/reduced_form_from_panels.py` (estimation code in `python_code_KuaiRand_full/analyze_*.py`), `evaluation/make_retention_tables.py` | `results/tables/retention_reduced_form_tables.md`; coefficients in `results/reduced_form/{new,old}/` |
 
 The regression specifications (fixed effects, controls, clustering, units) are written out in the docstrings of
 `python_code_KuaiRand_full/analyze_full_session_mean_eu_and_score_return.py` and
@@ -57,16 +54,16 @@ The regression specifications (fixed effects, controls, clustering, units) are w
 
 ```
 README.md, requirements.txt, requirements-pipeline.txt, DATA_MANIFEST.md
-paper/                        scripts that build the paper's tables and figures from processed data (+ run_all.sh)
+paper/                        run_all.sh (quickstart) and the reduced-form re-estimation
 evaluation/                   off-policy evaluation, duration-bin analysis, table generators, reduced-form wrappers
-python_code_KuaiRand_full/    the full pipeline: notebooks 01-10, 18 and the modules/scripts they call
+python_code_KuaiRand_full/    the full pipeline: notebooks 01-13d, 18 and the modules/scripts they call
   baselines/                  D2Q, WTG/DVR, PDA: labels, training, full-catalog scoring
   text_author_features/       raw-history EU predictor: video texts, text embeddings, features, training, scoring
-  videos_only_eval/           optional videos-only catalog (not used in the reported results)
+  videos_only_eval/           videos-only catalog (robustness check): excluded items and rank corrections
   model_outputs/              trained completion model and baseline checkpoints (small)
 overnight_runner/             run_job.py + jobs/*.json: the exact sequence of pipeline steps that produced the results
 processed_data_KuaiRand/      processed data needed by paper/run_all.sh (Git LFS)
-results/                      regenerated tables/figures; results/reference/ holds the reported versions
+results/                      regenerated tables; results/reference/ holds the reported versions
 scripts/                      export of the larger processed data (see DATA_MANIFEST.md)
 ```
 
@@ -76,34 +73,35 @@ scripts/                      export of the larger processed data (see DATA_MANI
   <https://zenodo.org/records/10439422> and the supplementary video captions and categories from
   <https://zenodo.org/records/18159199>, and unpack so that `KuaiRand-27K/data/log_standard_4_08_to_4_21_27k_part1.csv` etc.
   exist at the repo root. The raw data (about 53 GB unpacked) is not redistributed here.
-- **Processed data in this repo (about 370 MB):** ranker outputs on the random log, the analysis frame, the fitted structural
-  model (`final_state_dict.pt`, action parameters, feature specification) and the reduced-form panels.
+- **Processed data in this repo (about 490 MB):** ranker outputs on the random log, the analysis frames, the videos-only rank
+  corrections, the fitted structural model (`final_state_dict.pt`, action parameters, feature specification) and the reduced-form panels.
 - **Larger intermediate data (about 110 GB):** listed with sizes in `DATA_MANIFEST.md`; rebuilt by the pipeline below or copied
   into the repo with `scripts/export_processed_data.py`.
 
 ## Full pipeline
 
-Every step was run with `overnight_runner/run_job.py <job>`; the job files in `overnight_runner/jobs/` record the exact
-notebook cells, scripts, arguments and environment variables. Run them from the repo root (`python overnight_runner/run_job.py setup`, …).
-`setup` builds a shadow project root (`overnight_runner/root/`) in which the preprocessing notebooks are re-run for the
-expanded user sample (activity thresholds set by environment variables in `nb02.json`).
+Run everything from the repo root, in the order below. A step is a notebook (run in Jupyter), a plain command, or a job:
+`python overnight_runner/run_job.py <job>` runs `overnight_runner/jobs/<job>.json`, which records the exact notebook cells, string
+patches, script, arguments and environment variables that were used. The `setup` job builds a shadow project root
+(`overnight_runner/root/`) in which notebooks 02–09 are re-run for the expanded user sample (activity thresholds set by
+environment variables in `nb02.json`); later stages read from it.
 
-| Stage | Jobs (in order) | Main code | Compute |
+| Stage | Steps (in order) | Main code | Compute |
 |---|---|---|---|
-| 0. Targets from raw logs | (run Notebook 01 once) | `01_clean_data_construct_prediction_targets.ipynb` | CPU |
-| 0b. Original-sample runs whose outputs later stages reuse | run notebooks 05, 06 (head weights), 11 (EU MLP; its feature statistics are reused), 11f (larger EU MLP), 12, 13 (random-log features and scores used as audit references), 13d (first full-catalog run; its staged assets and shards are reused) | these notebooks and the modules they import | local CPU/MPS; 11f and 13d on Modal |
-| 1. Features for the expanded sample | `setup`, `nb02`, `nb03`, `nb04`, `nb05` (data cells), `nb07`, `python overnight_runner/burnin_exclusions.py .`, `nb08`, `nb09` | notebooks 02–09, `kuairand_preperiod_history.py`, `kuairand_preperiod_context.py` | CPU, hours; ~50 GB disk |
-| 2. Structural model with actions (warm start) | `prep_labels`, `struct_launch`, `struct_status`, `struct_collect` | `kuairand_structural_eu_actions*.py`, `modal_structural_eu_actions_expanded.py` | Modal GPU |
-| 3. Utility-in-actions structural model → EU labels (84.8M rows) | `uo_launch`, `uo_status`, `uo_collect`, `uo_verify` | `kuairand_structural_eu_utility_only_expanded.py`, `kuairand_structural_eu_utility_actions.py` | Modal H100, about 3.4 h |
-| 4. Raw-history EU predictor | `python python_code_KuaiRand_full/build_utility_only_predictor_inputs.py`, `rh_texts_v2`, `rh_embed_launch`, `rh_embed_collect`, `rh_inputs`, `rh_train_launch`, `rh_train_collect` | `text_author_features/` | Modal GPU |
-| 5. Score the full catalog in every random-log context (EU, completion) | `ope_texts_v3`, `ope_embed_*`, `ope_assets`, `ope_tests`, `ope_stage`, `ope_pilot`, `ope_launch`, `ope_collect` | `text_author_features/modal_run_full_catalog_raw_history.py`, `text_author_features/kuairand_raw_history_asof.py` | Modal L4, about 19 container-hours (≈ $30) |
-| 6. Baselines | labels + training: `baselines/run_all_baselines.sh`; score: `bl_stage`, `bl_pilot`, `bl_launch`, `bl_collect_parts` | `baselines/` | train on a laptop GPU (MPS), about 20 min per model; score on Modal L40S, about 7 container-hours (≈ $18) |
-| 7. Evaluation, tables, figures | `paper/run_all.sh` | `evaluation/`, `paper/` | CPU, 1–2 min |
-| 8. Reduced form (session return, same-day watching) | `python evaluation/rekey_new_eu_original_users.py .`, then `ret_session`, `ret_firstk` | `analyze_*.py`, `evaluation/run_retention_new_eu.py` | CPU, minutes |
+| 0. Original sample (2,193 users); its outputs are reused later | notebooks 01–10; then 11 (EU MLP; its feature statistics are reused), 11f, 12, 13 (audit references), 13d (first full-catalog run; its staged assets are reused), 18 (actions model; warm start for stage 2); `python python_code_KuaiRand_full/materialize_preperiod_completion_predictions.py`; reduced form with the old EU label: `python python_code_KuaiRand_full/analyze_full_session_mean_eu_and_score_return.py`, `python python_code_KuaiRand_full/analyze_first_k_daily_eu_score_remaining_positive_watch.py` | the notebooks and the modules they import | local CPU/MPS; 11f, 13d and 18 on Modal |
+| 1. Features for the expanded sample (22,821 users) | `setup`, `nb02`, `nb03`, `nb04`, `nb05` (data cells), `nb07`, `python overnight_runner/burnin_exclusions.py .`, `nb08`, `nb09` | notebooks 02–09, `kuairand_preperiod_history.py`, `kuairand_preperiod_context.py` | CPU, hours; ~50 GB disk |
+| 2. Structural model with actions (warm start for stage 3) | `prep_labels`, `struct_check`, `struct_launch`, `struct_status`, `struct_collect` | `kuairand_structural_eu_actions*.py`, `modal_structural_eu_actions_expanded.py` | CPU check, then Modal GPU |
+| 3. Utility-in-actions structural model → EU labels (84.8M rows) | `smoke_u`, `uo_check5`, `uo_launch`, `uo_status`, `uo_collect`, `uo_verify` | `kuairand_structural_eu_utility_only_expanded.py`, `kuairand_structural_eu_utility_actions.py`, `smoke_utility_only_actions.py` | CPU checks, then Modal H100, about 3.4 h |
+| 4. Raw-history EU predictor | `python python_code_KuaiRand_full/build_utility_only_predictor_inputs.py`; video texts and embeddings: `ta_texts`, `ta_embed_launch`, `ta_embed_collect` (v1), `rh_texts_v2`, `rh_embed_launch`, `rh_embed_collect` (v2); `rh_inputs`, `rh_train_launch`, `rh_train_collect` | `text_author_features/` | Modal L4 (embeddings), L40S (training) |
+| 5. Score the full catalog in every random-log context (EU, completion) | `ope_texts_v3`, `ope_embed_launch`, `ope_embed_collect` (v3 texts), `ope_assets`, `ope_tests`, `ope_stage`, `ope_pilot`, `ope_launch`, `ope_status`, `ope_collect` | `text_author_features/modal_run_full_catalog_raw_history.py`, `text_author_features/kuairand_raw_history_asof.py` | Modal L4, about 19 container-hours (≈ $30) |
+| 6. Baselines | labels + training: `bash python_code_KuaiRand_full/baselines/run_all_baselines.sh`; scoring: `bl_stage`, `bl_pilot`, `bl_launch`, `bl_status`, `bl_collect_parts` | `baselines/` | train on a laptop GPU (MPS), about 20 min per model; score on Modal L40S, about 7 container-hours (≈ $18) |
+| 7. Videos-only catalog (robustness check) | `python python_code_KuaiRand_full/videos_only_eval/build_excluded_items.py .`, `vo_pilot`, `vo_launch`, `vo_status`, `vo_collect` | `videos_only_eval/` | Modal L4/L40S |
+| 8. Reduced form with the new EU label | `python evaluation/rekey_new_eu_original_users.py .`, `ret_session`, `ret_firstk` | `evaluation/run_retention_new_eu.py`, `analyze_*.py` | CPU, minutes |
+| 9. Evaluation and tables | `bash paper/run_all.sh` | `evaluation/`, `paper/` | CPU, 1–2 min |
 
-Modal stages need a Modal account (`modal token new`) and the packages in `requirements-pipeline.txt`. Each `modal_*.py` script has
-`stage`, `pilot`, `launch`, `status` and `collect` entry points; the pilot runs a few contexts and checks them against local
-computations before the paid run.
+Modal stages need a Modal account (`modal token new`) and the packages in `requirements-pipeline.txt`. The `modal_*.py` scripts
+have entry points such as `stage`, `pilot`, `launch`, `status` and `collect`; where there is a pilot, it runs a few contexts and
+checks them against local computations before the paid run.
 
 ## Reproducibility notes
 

@@ -8,3 +8,6 @@ KuaiRand-27K/
 overnight_runner/root/
 overnight_runner/logs/
 overnight_runner/compiled_cells/
+# outputs of paper/run_all.sh (regenerated; the reference copies are in results/reference/)
+results/logs/
+results/reduced_form/

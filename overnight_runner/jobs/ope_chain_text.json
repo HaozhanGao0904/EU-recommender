@@ -1,1 +1,0 @@
-{"kind": "script", "script": "${ROOT}/overnight_runner/chain.py", "args": ["ope_texts_v3", "ope_embed_launch", "ope_embed_collect"]}

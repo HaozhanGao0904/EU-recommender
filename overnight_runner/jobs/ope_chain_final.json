@@ -1,1 +1,0 @@
-{"kind": "script", "script": "${ROOT}/overnight_runner/chain.py", "args": ["ope_collect", "ope_eval"]}

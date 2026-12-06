@@ -6,6 +6,6 @@ transformers==4.46.3
 sentence-transformers==3.3.1
 # modal: the version used was not recorded; any current release that supports modal.App / Volume / .remote() should work.
 modal
-# Notebooks 01-10 are executed headless by overnight_runner/run_job.py (nbformat is used to read cells).
+matplotlib==3.10.7
+# The notebooks run in Jupyter; notebooks 02-09 are also executed headless by overnight_runner/run_job.py.
 jupyter
-nbformat

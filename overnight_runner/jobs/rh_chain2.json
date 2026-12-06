@@ -1,1 +1,0 @@
-{"kind": "script", "script": "${ROOT}/overnight_runner/chain.py", "args": ["rh_inputs", "rh_train_launch", "rh_train_collect"]}

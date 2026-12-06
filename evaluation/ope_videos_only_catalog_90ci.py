@@ -1,4 +1,4 @@
-"""VIDEOS-ONLY CATALOG VERSION (copy of ope_baselines_90ci.py). The 292 catalog items that are ads or picture posts
+"""VIDEOS-ONLY CATALOG VERSION of the Top-q OPE in ope_baselines_levels_90ci.py. The 292 catalog items that are ads or picture posts
 (processed_data_KuaiRand/kuairand_eval_videos_only_v1/excluded_items.parquet) are removed from the candidate set: each ranker's logged-video rank
 in the 7,279-video catalog is rank_full - count, with the counts from videos_only_eval/modal_run_excluded_counts.py (exact; checked in the pilot
 against direct scoring of the kept catalog), and Top-q uses k = round(q * 7279 / 100). Exposures whose logged item is excluded are dropped
@@ -13,7 +13,7 @@ Checks first: every covered row is present once in every rank file; the baseline
 frozen 13d run's, row for row.
 Reported: each ranker's Top-q rate and events; EU minus each other ranker; each baseline minus completion; mean duration (s) of
 the videos each ranker puts in its Top-q set (logged exposures only), as a duration-bias diagnostic.
-Usage: python ope_baselines_90ci.py <project root>"""
+Usage: python evaluation/ope_videos_only_catalog_90ci.py <project root>"""
 import sys
 import numpy as np, pandas as pd, pyarrow as pa, pyarrow.csv as pcsv, pyarrow.parquet as pq
 from pathlib import Path

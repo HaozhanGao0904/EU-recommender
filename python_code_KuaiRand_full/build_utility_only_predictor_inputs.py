@@ -11,7 +11,7 @@
 3. train.parquet (roles 0-3) and validation.parquet (role 4), same column layout as the Notebook 11e inputs plus the
    three structural columns.
 
-Usage: python build_expanded_predictor_inputs.py
+Usage: python python_code_KuaiRand_full/build_utility_only_predictor_inputs.py
 """
 from __future__ import annotations
 
