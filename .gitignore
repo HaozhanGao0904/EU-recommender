@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# raw KuaiRand-27K data (download separately, see README)
+KuaiRand-27K
+KuaiRand-27K/
+# working folders of the overnight runner
+overnight_runner/root/
+overnight_runner/logs/
+overnight_runner/compiled_cells/

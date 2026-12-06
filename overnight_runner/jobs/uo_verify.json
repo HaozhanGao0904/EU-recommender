@@ -1,0 +1,1 @@
+{"kind": "script", "script": "${ROOT}/evaluation/verify_uo_labels.py", "args": []}

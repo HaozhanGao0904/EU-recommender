@@ -1,0 +1,7 @@
+{
+ "kind": "notebook",
+ "notebook": "${ROOT}/python_code_KuaiRand_full/07_estimate_category_beliefs.ipynb",
+ "cells": "all",
+ "cwd": "${ROOT}/overnight_runner/root",
+ "env": {}
+}

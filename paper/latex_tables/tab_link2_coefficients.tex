@@ -1,0 +1,28 @@
+\begin{tabular}{lrr}
+\toprule
+Context feature & Not interested ($z=0$) & Interested ($z=1$) \\
+\midrule
+$\log(1+\text{duration})$ & $-$1.225 & $-$0.442 \\
+Position in session & $-$0.060 & $-$0.074 \\
+Position in session, squared & +0.017 & +0.073 \\
+$\log(1+\text{videos in request})$ & +0.022 & $-$0.015 \\
+Hour of day (sine) & +0.008 & +0.007 \\
+Hour of day (cosine) & +0.003 & +0.004 \\
+Weekend & $-$0.000 & $-$0.004 \\
+Watched this author before & $-$0.013 & +0.024 \\
+Recent watch ratio (EMA) & +0.081 & $-$0.099 \\
+Recent any-play rate (EMA) & +0.031 & $-$0.018 \\
+Recent completion rate (EMA) & $-$0.073 & +0.041 \\
+Recent long-view rate (EMA) & +0.062 & +0.069 \\
+Recent rewatch rate (EMA) & +0.022 & +0.077 \\
+Recent short-view rate (EMA) & $-$0.308 & +0.000 \\
+Recent explicit-action rate (EMA) & $-$0.017 & +0.006 \\
+Long-view rate in this category (EMA) & +0.084 & +0.019 \\
+Watched this category before & $-$0.058 & $-$0.109 \\
+Recency of this category & +0.004 & +0.017 \\
+Entropy of recent categories & +0.010 & $-$0.000 \\
+Recency of this author & +0.006 & +0.003 \\
+$\log(1+\text{requests in previous session})$ & +0.017 & $-$0.018 \\
+Hours since previous session & +0.008 & +0.004 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,122 @@
+{
+  "best_epoch": 26,
+  "best_validation_mean_masked_bce": 0.11787832536181837,
+  "detailed_validation": {
+    "rows": 2842581,
+    "mean_masked_bce": 0.11787834231465974,
+    "metric_method": "ROC-AUC and average precision use 2048 probability bins",
+    "calibration_bins": 20,
+    "by_head": {
+      "y_complete": {
+        "valid": 2549155,
+        "positive": 229239,
+        "prevalence": 0.08992744654601231,
+        "mean_prediction": 0.09313154798670722,
+        "bce": 0.22330543197047042,
+        "brier": 0.06516286898454132,
+        "roc_auc_approx": 0.8561541461317168,
+        "average_precision_approx": 0.41955750459062635,
+        "expected_calibration_error": 0.0033689850805755073
+      },
+      "y_long_view": {
+        "valid": 2842581,
+        "positive": 418481,
+        "prevalence": 0.1472186720448775,
+        "mean_prediction": 0.15218293014517884,
+        "bce": 0.33112078272869344,
+        "brier": 0.10263886528941243,
+        "roc_auc_approx": 0.8130469232009339,
+        "average_precision_approx": 0.43997691196299876,
+        "expected_calibration_error": 0.004992844576816539
+      },
+      "y_rewatch": {
+        "valid": 2549155,
+        "positive": 39101,
+        "prevalence": 0.015338808350218013,
+        "mean_prediction": 0.0160868573198331,
+        "bce": 0.05686660936254944,
+        "brier": 0.01353365424176655,
+        "roc_auc_approx": 0.9094113027174924,
+        "average_precision_approx": 0.19581336915364583,
+        "expected_calibration_error": 0.0008411091149891918
+      },
+      "y_short_view": {
+        "valid": 2842581,
+        "positive": 1504177,
+        "prevalence": 0.5291588876447144,
+        "mean_prediction": 0.5248080906862556,
+        "bce": 0.47249098264370426,
+        "brier": 0.15643669337030866,
+        "roc_auc_approx": 0.8496053797923007,
+        "average_precision_approx": 0.877137290985034,
+        "expected_calibration_error": 0.007164252074075277
+      },
+      "is_like": {
+        "valid": 2842581,
+        "positive": 22113,
+        "prevalence": 0.007779197848715657,
+        "mean_prediction": 0.007270700175078142,
+        "bce": 0.030554754235464093,
+        "brier": 0.006671586396456225,
+        "roc_auc_approx": 0.9133460103069482,
+        "average_precision_approx": 0.228134395137396,
+        "expected_calibration_error": 0.0005315667259954557
+      },
+      "is_follow": {
+        "valid": 2842581,
+        "positive": 965,
+        "prevalence": 0.0003394802118215805,
+        "mean_prediction": 0.0002986319033502303,
+        "bce": 0.002791213348648908,
+        "brier": 0.0003381546121615381,
+        "roc_auc_approx": 0.6975154475335686,
+        "average_precision_approx": 0.008498863657726279,
+        "expected_calibration_error": 4.249807915247253e-05
+      },
+      "is_comment": {
+        "valid": 2842581,
+        "positive": 4018,
+        "prevalence": 0.0014135041358540002,
+        "mean_prediction": 0.0011858003961306993,
+        "bce": 0.009054395055620652,
+        "brier": 0.0013939710667553902,
+        "roc_auc_approx": 0.8509958818405468,
+        "average_precision_approx": 0.026465992292208158,
+        "expected_calibration_error": 0.00022883043847622602
+      },
+      "is_forward": {
+        "valid": 2842581,
+        "positive": 1921,
+        "prevalence": 0.000675794286952597,
+        "mean_prediction": 0.0005621074090027544,
+        "bce": 0.004259416206553743,
+        "brier": 0.0006301614020948338,
+        "roc_auc_approx": 0.8149145203818781,
+        "average_precision_approx": 0.11027456400603351,
+        "expected_calibration_error": 0.00011368687794984262
+      },
+      "is_profile_enter": {
+        "valid": 2842581,
+        "positive": 29006,
+        "prevalence": 0.010204106760722033,
+        "mean_prediction": 0.010882876144052584,
+        "bce": 0.045984278669249264,
+        "brier": 0.009589474510734372,
+        "roc_auc_approx": 0.8603537232835521,
+        "average_precision_approx": 0.10188263376689795,
+        "expected_calibration_error": 0.0007397834478480485
+      },
+      "is_hate": {
+        "valid": 2842581,
+        "positive": 1207,
+        "prevalence": 0.00042461410950118923,
+        "mean_prediction": 0.0003917802082822746,
+        "bce": 0.0023555589256430997,
+        "brier": 0.00040217708492598317,
+        "roc_auc_approx": 0.8630814912189154,
+        "average_precision_approx": 0.0753308233578256,
+        "expected_calibration_error": 0.00011350455458680308
+      }
+    }
+  }
+}

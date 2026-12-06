@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "method": "d2q",
+  "gamma": null,
+  "device": "mps",
+  "epochs_run": 34,
+  "best_epoch": 29,
+  "best_validation_loss": 0.036437442015099124,
+  "train_rows_per_epoch": 10391486,
+  "validation_rows": 2549155,
+  "seconds": 1252.6705253124237,
+  "smoke_test": false
+}

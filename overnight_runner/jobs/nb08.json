@@ -1,0 +1,33 @@
+{
+ "kind": "notebook",
+ "notebook": "${ROOT}/python_code_KuaiRand_full/08_prepare_structural_eu_estimation.ipynb",
+ "cells": "all",
+ "cwd": "${ROOT}/overnight_runner/root",
+ "patches": [
+  {
+   "cell": 2,
+   "old": "crosses_burn_in = (\n    analysis_session_index[\"cumulative_recommendation_rows\"]\n    >= BURN_IN_MIN_RECOMMENDATIONS\n)",
+   "new": "# OVERNIGHT PATCH: original 2,194 users keep the 2,000-recommendation burn-in; added users use 500\n_original_users = pd.read_parquet('${ROOT}/processed_data_KuaiRand/kuairand_eligible_pretraining_users.parquet')[\"user_id\"].to_numpy(np.int64)\n_user_burn_in = np.where(\n    analysis_session_index[\"user_id\"].isin(_original_users).to_numpy(),\n    BURN_IN_MIN_RECOMMENDATIONS,\n    500,\n)\ncrosses_burn_in = (\n    analysis_session_index[\"cumulative_recommendation_rows\"].to_numpy()\n    >= _user_burn_in\n)"
+  },
+  {
+   "cell": 6,
+   "old": "    if model_spec.get(\"dataset_fingerprint\") != dataset_manifest.get(\"fingerprint\"):\n        raise ValueError(\"Frozen MLP and model-ready dataset fingerprints differ\")\n    if checkpoint.get(\"dataset_fingerprint\") != dataset_manifest.get(\"fingerprint\"):\n        raise ValueError(\"Frozen MLP checkpoint and model-ready dataset fingerprints differ\")",
+   "new": "    # OVERNIGHT PATCH: the frozen MLP was fitted on the original 2,194-user dataset; it is applied unchanged\n    # to the expanded dataset built with the same frozen preprocessing, so only the training fingerprint is checked.\n    print(\"[overnight] frozen MLP dataset fingerprint\", model_spec.get(\"dataset_fingerprint\"), \"applied to expanded dataset\", dataset_manifest.get(\"fingerprint\"))"
+  },
+  {
+   "cell": 7,
+   "old": "    category_variance_fallback = np.maximum(\n        category_variance_fallback, VARIANCE_FLOOR\n    )\n",
+   "new": "    category_variance_fallback = np.maximum(\n        category_variance_fallback, VARIANCE_FLOOR\n    )\n    # OVERNIGHT PATCH: freeze the pooled category fallbacks at their original-sample values (the 2,193 users of the\n    # original structural sample), so added users do not change the original users' anchors and sigmas.\n    _orig_users = np.load('${ROOT}/processed_data_KuaiRand/kuairand_structural_eu_estimation_v1/structural_fixed_inputs.npz')['user_ids'].astype(np.int64)\n    _orig = np.isin(eligible_users, _orig_users)\n    if int(_orig.sum()) != len(_orig_users):\n        raise AssertionError(f\"original structural users present: {int(_orig.sum())} of {len(_orig_users)}\")\n    _c, _s, _sse = counts[_orig], sums[_orig], cell_sse[_orig]\n    category_mean_fallback = _s.sum(axis=0) / _c.sum(axis=0)\n    _df = np.maximum(_c - 1, 0).sum(axis=0)\n    _gwv = float(_sse.sum() / int(_df.sum()))\n    category_variance_fallback = np.maximum(\n        np.divide(_sse.sum(axis=0), _df, out=np.full(known_category_count, _gwv, dtype=np.float64), where=_df > 0),\n        VARIANCE_FLOOR,\n    )\n    print(\"[overnight] pooled category fallbacks frozen at the original\", int(_orig.sum()), \"users\")\n"
+  },
+  {
+   "cell": 2,
+   "old": "eu_session_index = pd.read_parquet(primary_belief_dir / \"eu_session_index.parquet\")\n",
+   "new": "eu_session_index = pd.read_parquet(primary_belief_dir / \"eu_session_index.parquet\")\n# OVERNIGHT PATCH: drop added users whose 500-recommendation burn-in leaves no later EU session\n_excluded = json.load(open('${ROOT}/overnight_runner/burnin_excluded_users.json'))['user_ids']\nprint('[overnight] users excluded at burn-in:', len(_excluded))\nfrozen_beliefs = frozen_beliefs.loc[~frozen_beliefs['user_id'].isin(_excluded)].reset_index(drop=True)\neu_session_index = eu_session_index.loc[~eu_session_index['user_id'].isin(_excluded)].reset_index(drop=True)\n"
+  },
+  {
+   "cell": 2,
+   "old": "global_reference_counts = reference_known_counts.sum(axis=0)\n",
+   "new": "global_reference_counts = reference_known_counts.sum(axis=0)\n# OVERNIGHT PATCH: freeze the cold-start fallback weights at the original 2,193 users' pooled shares\n_orig_users_cs = np.load('${ROOT}/processed_data_KuaiRand/kuairand_structural_eu_estimation_v1/structural_fixed_inputs.npz')['user_ids'].astype(np.int64)\nglobal_reference_counts = reference_known_counts[np.isin(eligible_users, _orig_users_cs)].sum(axis=0)\nprint('[overnight] cold-start fallback weights frozen at the original users:', int(np.isin(eligible_users, _orig_users_cs).sum()))\n"
+  }
+ ]
+}

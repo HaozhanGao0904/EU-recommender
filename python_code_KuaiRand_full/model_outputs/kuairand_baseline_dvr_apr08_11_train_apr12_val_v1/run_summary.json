@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "method": "dvr",
+  "gamma": null,
+  "alpha": 0.1,
+  "device": "mps",
+  "epochs_run": 23,
+  "best_epoch": 18,
+  "best_validation_loss": 0.9065198075440686,
+  "train_rows_per_epoch": 10391486,
+  "validation_rows": 2549155,
+  "seconds": 823.9260129928589,
+  "smoke_test": false
+}

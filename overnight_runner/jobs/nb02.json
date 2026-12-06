@@ -1,0 +1,24 @@
+{
+ "kind": "notebook",
+ "notebook": "${ROOT}/python_code_KuaiRand_full/02_construct_static_prediction_features.ipynb",
+ "cells": "all",
+ "cwd": "${ROOT}/overnight_runner/root",
+ "env": {
+  "KUAIRAND_OUTPUT_DIR": "${ROOT}/overnight_runner/root/processed_data_KuaiRand",
+  "KUAIRAND_MIN_DISTINCT_BLOCKS": "200",
+  "KUAIRAND_MIN_POSITIVE_INTERACTIONS": "500",
+  "KUAIRAND_FROZEN_PREPROCESSING": "${ROOT}/processed_data_KuaiRand/kuairand_static_preprocessing_eligible_train.pkl"
+ },
+ "patches": [
+  {
+   "cell": 5,
+   "old": "user_feature_arrays: dict[str, np.ndarray] = {}",
+   "new": "# OVERNIGHT PATCH: replace the refit with the frozen preprocessing fitted on the original 2,194 users\nwith open(os.environ['KUAIRAND_FROZEN_PREPROCESSING'], 'rb') as _frozen_handle:\n    preprocessing = pickle.load(_frozen_handle)\nactive_vocabulary = preprocessing['categorical']['u_user_active_degree']['vocabulary']\nprint('[overnight] using frozen preprocessing; selection recorded in it:', preprocessing['selection'])\nuser_feature_arrays: dict[str, np.ndarray] = {}"
+  },
+  {
+   "cell": 3,
+   "old": "        if cached_fingerprints != expected_source_fingerprints:",
+   "new": "        if not all(  # OVERNIGHT PATCH: tolerate sub-millisecond mtime representation differences\n            cached_fingerprints.get(_k, {}).get('path') == _v['path']\n            and cached_fingerprints[_k]['size_bytes'] == _v['size_bytes']\n            and abs(cached_fingerprints[_k]['mtime_ns'] - _v['mtime_ns']) < 1_000_000\n            for _k, _v in expected_source_fingerprints.items()\n        ):"
+  }
+ ]
+}

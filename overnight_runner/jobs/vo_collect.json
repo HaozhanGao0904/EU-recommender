@@ -1,0 +1,1 @@
+{"kind": "script", "script": "${ROOT}/python_code_KuaiRand_full/videos_only_eval/modal_run_excluded_counts.py", "args": ["collect"], "cwd": "${ROOT}"}

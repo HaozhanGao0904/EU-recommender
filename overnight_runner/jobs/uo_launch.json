@@ -1,0 +1,7 @@
+{
+ "kind": "script",
+ "script": "${ROOT}/python_code_KuaiRand_full/modal_structural_eu_utility_only_expanded.py",
+ "args": [
+  "launch"
+ ]
+}

@@ -1,0 +1,8 @@
+# Evaluation, tables, figures and reduced-form re-estimation (CPU only; enough for paper/run_all.sh).
+# Exact versions = those pinned in the project's Modal images (python 3.11).
+numpy==2.1.3
+pandas==2.2.3
+pyarrow==21.0.0
+polars==1.32.0
+scipy==1.15.3
+matplotlib==3.10.7

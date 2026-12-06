@@ -1,0 +1,36 @@
+{
+  "run_name": "kuairand_structural_eu_utility_only_expanded_v1",
+  "actions": [
+    "is_like",
+    "is_follow",
+    "is_comment",
+    "is_forward",
+    "is_profile_enter",
+    "is_hate"
+  ],
+  "device": "cuda",
+  "nodes": 16,
+  "chunk_rows": 2000000,
+  "warmup_iter": 30,
+  "outer_steps": 120,
+  "inner_iter": 20,
+  "rel_tol": 1e-07,
+  "patience": 3,
+  "max_fit_minutes": 200.0,
+  "start_state": "/vol/structural_eu_actions_expanded/kuairand_structural_eu_actions_expanded_v1/results_fast/final_state_dict.pt",
+  "start_state_sha256": "4ffe4dcc8e551cecaa0de80d6f5835b79974867df439355bbb0b3f694e65d607",
+  "code_sha256": {
+    "kuairand_structural_eu_utility_only_expanded.py": "3b019ffb8806070b703debfbfa96df8f237250d827551e0115f06732db58cc59",
+    "kuairand_structural_eu_actions_expanded.py": "dc19ff222a6c8a489c05c0981db81ecc99d6bc9c786776a6d2daa43a5fefc9fb",
+    "kuairand_structural_eu_utility_actions.py": "3628e99b9169a7772af32cdd36bc1af28b57550ecdc0e1de646683932ebcf802",
+    "kuairand_structural_eu_actions.py": "734c7850fe7b4ab308bb0b1639600bd0ab2a1512d0f502d83843e2198efeb583"
+  },
+  "anchor": {
+    "rows_per_unit_rho_original": 366.0137997863057,
+    "rows_per_unit_rho_expanded": 179.88866876067266,
+    "mu_anchor_lambda": 0.1017334227630695
+  },
+  "measurement_ridge_lambda": 1e-05,
+  "action_ridge_lambda": 1e-05,
+  "max_parts": null
+}

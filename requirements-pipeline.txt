@@ -1,0 +1,11 @@
+# Full pipeline (preprocessing notebooks, structural estimation, EU predictor, scoring). GPU stages run on Modal in the image
+# pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime with python 3.11 and the packages below (as pinned in the modal_*.py files).
+-r requirements.txt
+torch==2.5.1
+transformers==4.46.3
+sentence-transformers==3.3.1
+# modal: the version used was not recorded; any current release that supports modal.App / Volume / .remote() should work.
+modal
+# Notebooks 01-10 are executed headless by overnight_runner/run_job.py (nbformat is used to read cells).
+jupyter
+nbformat

@@ -1,0 +1,73 @@
+{
+  "all": {
+    "rows": 84795882,
+    "share": 1.0,
+    "mean_EU_new": 0.02138152194090821,
+    "mean_EU_old": 0.021875008659024968,
+    "sd_EU_new": 0.6399551474875881,
+    "sd_EU_old": 0.6323010929485054,
+    "corr_new_old": 0.9719894775499688,
+    "mean_lift_new (EU - EU_watch_only)": -0.0008356826315770734,
+    "mean_lift_old": -7.598412755928727e-05
+  },
+  "no_action": {
+    "rows": 81431812,
+    "share": 0.9603274366554735,
+    "mean_EU_new": -0.008696548782821013,
+    "mean_EU_old": 0.010736345069950248,
+    "sd_EU_new": 0.6182872096992316,
+    "sd_EU_old": 0.6269485550275288,
+    "corr_new_old": 0.9900377143195155,
+    "mean_lift_new (EU - EU_watch_only)": -0.017386021676407463,
+    "mean_lift_old": 0.0002671406897267664
+  },
+  "like": {
+    "rows": 1382515,
+    "share": 0.016304034669985507,
+    "mean_EU_new": 0.5917987682247818,
+    "mean_EU_old": 0.16907907558843385,
+    "sd_EU_new": 0.7362220015732479,
+    "sd_EU_old": 0.6914648767317871,
+    "corr_new_old": 0.8074687185894996,
+    "mean_lift_new (EU - EU_watch_only)": 0.3455224587392535,
+    "mean_lift_old": -0.022778161854550533
+  },
+  "hate": {
+    "rows": 40783,
+    "share": 0.0004809549595816457,
+    "mean_EU_new": -0.5851907925115601,
+    "mean_EU_old": -0.240479788471185,
+    "sd_EU_new": 0.7042951288836281,
+    "sd_EU_old": 0.5435286392762227,
+    "corr_new_old": 0.7999482241474181,
+    "mean_lift_new (EU - EU_watch_only)": -0.3813306723680419,
+    "mean_lift_old": -0.1399905417649053
+  },
+  "two_plus_positive": {
+    "rows": 224237,
+    "share": 0.002644432662425753,
+    "mean_EU_new": 1.1513047557955192,
+    "mean_EU_old": 0.21588853931608135,
+    "sd_EU_new": 0.7907087701356144,
+    "sd_EU_old": 0.7007392051648575,
+    "corr_new_old": 0.635709964336852,
+    "mean_lift_new (EU - EU_watch_only)": 0.7713916723768048,
+    "mean_lift_old": -0.061363627639211445
+  },
+  "EU_new_quantiles_1pct_sample": {
+    "p0.1": -1.833,
+    "p1": -1.197,
+    "p10": -0.67,
+    "p50": -0.15,
+    "p90": 0.953,
+    "p99": 1.546,
+    "p99.9": 1.971
+  },
+  "empty_cells": {
+    "count": 28170,
+    "max_abs_mu_minus_anchor": 0.0,
+    "max_abs_mu_active": 6.66619873046875,
+    "finite": true
+  },
+  "table_vs_label_mu_max_abs_diff_part0": 0.0
+}

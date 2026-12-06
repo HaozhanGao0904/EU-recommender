@@ -1,0 +1,25 @@
+{
+ "kind": "script",
+ "script": "${ROOT}/python_code_KuaiRand_full/kuairand_structural_eu_utility_only_expanded.py",
+ "args": [
+  "check",
+  "--processed-root",
+  "${ROOT}/overnight_runner/root/processed_data_KuaiRand",
+  "--old-processed-root",
+  "${ROOT}/processed_data_KuaiRand",
+  "--init-dir",
+  "${ROOT}/processed_data_KuaiRand/kuairand_structural_eu_actions_v1/actions",
+  "--start-state",
+  "${ROOT}/processed_data_KuaiRand/kuairand_structural_eu_actions_expanded_v1/final_state_dict.pt",
+  "--output-root",
+  "${ROOT}/processed_data_KuaiRand/kuairand_structural_eu_utility_only_expanded_v1/check",
+  "--smoke-summary",
+  "${ROOT}/processed_data_KuaiRand/kuairand_structural_eu_actions_expanded_v1/smoke_utility_only_actions/summary.json",
+  "--device",
+  "cpu",
+  "--max-parts",
+  "8",
+  "--check-users",
+  "200"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "status": "complete",
+  "mapping_validation": {
+    "sessions": 354273,
+    "users": 2193,
+    "timestamp_blocks": 5870921,
+    "recommendation_rows": 35051897,
+    "score_rows": 35051897,
+    "completion_rows": 35051897,
+    "session_key_mismatches": 0
+  },
+  "all_sessions": 354273,
+  "comparison_sessions_with_mean_eu": 332174,
+  "comparison_users": 2193,
+  "fixed_effects": [
+    "user_id",
+    "local session-end date-by-hour"
+  ],
+  "cluster": "user_id",
+  "mean_eu_definition": "unweighted mean EU over all EU-labeled recommendations in the completed session",
+  "mean_completion_definition": "unweighted mean frozen predicted-completion probability over all recommendations in the completed session",
+  "mean_score_definition": "unweighted mean structural score over all recommendations in the completed session",
+  "adjusted_controls": [
+    "log1p_session_recommendations",
+    "log1p_session_play_minutes",
+    "eu_label_coverage"
+  ],
+  "exposure_summaries": {
+    "mean_eu": 0.04010577715410799,
+    "sd_eu": 0.30229453224801833,
+    "mean_score": -5.184066735750061,
+    "sd_score": 4.79084758379226,
+    "mean_completion": 0.11924814588159398,
+    "sd_completion": 0.09662880818949982,
+    "eu_score_correlation": 0.10460821155539228,
+    "eu_completion_correlation": 0.07230219325653757,
+    "completion_score_correlation": 0.7727950854124672,
+    "mean_eu_label_coverage": 0.7201696084325716
+  },
+  "outcome_baselines": {
+    "next_session_gap_minutes": 87.44887259786873,
+    "median_next_session_gap_minutes": 30.62226666666667,
+    "return_within_1h": 0.692009215838439,
+    "return_within_6h": 0.9305634225169094,
+    "return_within_24h": 0.9995819309337785
+  },
+  "artifacts": {
+    "session_panel": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_full_session_new_eu_completion_score_return_v1/full_session_eu_completion_score_return_panel.parquet",
+    "coefficients": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_full_session_new_eu_completion_score_return_v1/full_session_eu_completion_score_return_twfe.csv",
+    "joint_standardized_coefficients": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_full_session_new_eu_completion_score_return_v1/full_session_eu_completion_score_return_joint_standardized_twfe.csv",
+    "nested_comparisons": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_full_session_new_eu_completion_score_return_v1/full_session_eu_completion_score_return_nested_comparisons.csv"
+  },
+  "joint_model_contract": {
+    "exposures": [
+      "full_session_mean_eu",
+      "full_session_mean_completion",
+      "full_session_mean_score"
+    ],
+    "exposure_standardization": "one standard deviation after absorbing user and local date-hour fixed effects",
+    "controls": [
+      "log1p_session_recommendations",
+      "log1p_session_play_minutes",
+      "eu_label_coverage"
+    ],
+    "nested_comparisons": [
+      "EU added to completion plus score",
+      "completion plus score added to EU"
+    ],
+    "fit_metric": "within R-squared on an identical outcome-specific sample"
+  },
+  "interpretation_warning": "Completed-session exposures precede next-session outcomes, but endogenous session stopping and nonrandom recommendation composition prevent causal interpretation."
+}

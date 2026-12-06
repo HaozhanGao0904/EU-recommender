@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "K_values": [
+    30,
+    50,
+    100
+  ],
+  "date_range": [
+    20220409,
+    20220421
+  ],
+  "exposure_window": "all complete timestamp blocks through the block containing recommendation K",
+  "outcome": "log1p count of remaining same-calendar-day recommendation impressions with play_time_ms > 0 and valid positive duration_ms, after the cutoff block",
+  "exposures": [
+    "early mean EU among labeled rows",
+    "early mean frozen predicted-completion probability over all early rows",
+    "early mean score over all early rows"
+  ],
+  "controls": [
+    "log1p first-window mean video length in seconds",
+    "log1p actual first-window recommendation count"
+  ],
+  "fixed_effects": [
+    "user_id",
+    "raw calendar date",
+    "cutoff clock hour"
+  ],
+  "cluster": "user_id",
+  "panel_summaries": [
+    {
+      "K": 30,
+      "user_days_reaching_K": 28220,
+      "users": 2193,
+      "mean_early_eu_labels": 19.935506732813607,
+      "mean_remaining_positive_watch_recommendations": 866.3765060240963,
+      "median_remaining_positive_watch_recommendations": 722.0,
+      "share_zero_remaining_positive_watch_recommendations": 0.0005669737774627923
+    },
+    {
+      "K": 50,
+      "user_days_reaching_K": 28172,
+      "users": 2193,
+      "mean_early_eu_labels": 32.739883572341334,
+      "mean_remaining_positive_watch_recommendations": 853.275273321028,
+      "median_remaining_positive_watch_recommendations": 708.5,
+      "share_zero_remaining_positive_watch_recommendations": 0.0004259548487860287
+    },
+    {
+      "K": 100,
+      "user_days_reaching_K": 28050,
+      "users": 2193,
+      "mean_early_eu_labels": 64.48969696969696,
+      "mean_remaining_positive_watch_recommendations": 820.8606060606061,
+      "median_remaining_positive_watch_recommendations": 673.0,
+      "share_zero_remaining_positive_watch_recommendations": 0.0005704099821746881
+    }
+  ],
+  "artifacts": {
+    "panel": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_first_k_daily_eu_completion_score_positive_watch_v2/first_k_daily_eu_completion_score_positive_watch_panel.parquet",
+    "coefficients": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_first_k_daily_eu_completion_score_positive_watch_v2/first_k_daily_eu_completion_score_positive_watch_twfe.csv",
+    "joint_standardized_coefficients": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_first_k_daily_eu_completion_score_positive_watch_v2/first_k_daily_eu_completion_score_positive_watch_joint_standardized_twfe.csv",
+    "nested_comparisons": "/Users/haozhangao/Desktop/RecSys Research/processed_data_KuaiRand/kuairand_first_k_daily_eu_completion_score_positive_watch_v2/first_k_daily_eu_completion_score_positive_watch_nested_comparisons.csv"
+  },
+  "joint_model_contract": {
+    "models": [
+      "EU plus existing controls and fixed effects",
+      "completion plus score plus existing controls and fixed effects",
+      "EU plus completion plus score plus existing controls and fixed effects"
+    ],
+    "exposure_standardization": "one standard deviation after absorbing user, date, and cutoff-hour fixed effects",
+    "sample": "one identical complete-case sample within each K and minimum-EU-label group",
+    "fit_metric": "within R-squared",
+    "nested_comparisons": [
+      "EU added to completion plus score",
+      "completion plus score added to EU"
+    ]
+  },
+  "interpretation_warning": "The outcome measures continued positive-play impressions, but positive play can include very short or autoplay exposure. Reaching K, EU-label availability, and time-varying user demand remain nonrandom."
+}

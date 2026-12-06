@@ -1,0 +1,7 @@
+{
+ "kind": "notebook",
+ "notebook": "${ROOT}/python_code_KuaiRand_full/03_construct_preperiod_history_features.ipynb",
+ "cells": "all",
+ "cwd": "${ROOT}/overnight_runner/root",
+ "env": {}
+}

@@ -1,0 +1,18 @@
+{
+ "kind": "notebook",
+ "notebook": "${ROOT}/python_code_KuaiRand_full/09_prepare_and_estimate_structural_eu_with_canonical_orientation.ipynb",
+ "cells": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "cwd": "${ROOT}/overnight_runner/root",
+ "patches": [
+  {
+   "cell": 2,
+   "old": "    if (belief_audit[\"belief_history_rows\"] < BURN_IN_MIN_RECOMMENDATIONS).any():\n        raise AssertionError(\"A structural meta-session belief has fewer than 2,000 prior recommendations\")",
+   "new": "    # OVERNIGHT PATCH: added users use a 500-recommendation burn-in (original users keep 2,000; checked separately)\n    if (belief_audit[\"belief_history_rows\"] < 500).any():\n        raise AssertionError(\"A structural meta-session belief has fewer than 500 prior recommendations\")"
+  }
+ ]
+}

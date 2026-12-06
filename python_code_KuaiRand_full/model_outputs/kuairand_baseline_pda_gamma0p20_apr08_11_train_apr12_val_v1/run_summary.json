@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "method": "pda",
+  "gamma": 0.2,
+  "device": "mps",
+  "epochs_run": 27,
+  "best_epoch": 22,
+  "best_validation_loss": 0.22455845662582308,
+  "train_rows_per_epoch": 10391486,
+  "validation_rows": 2549155,
+  "seconds": 905.3340930938721,
+  "smoke_test": false
+}

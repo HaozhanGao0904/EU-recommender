@@ -1,0 +1,15 @@
+{
+ "kind": "notebook",
+ "notebook": "${ROOT}/python_code_KuaiRand_full/05_train_preperiod_multitask_mlp.ipynb",
+ "cells": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "cwd": "${ROOT}/overnight_runner/root",
+ "env": {}
+}

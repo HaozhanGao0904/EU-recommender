@@ -1,0 +1,262 @@
+{
+  "dataset_fingerprint": "bce602a96398fa9a",
+  "partition_fingerprint": "15888206cc4fbe6f",
+  "training_role_code": 0,
+  "validation_role_code": 1,
+  "normalized_continuous_features": [
+    "u_follow_user_num_log1p",
+    "u_fans_user_num_log1p",
+    "u_friend_user_num_log1p",
+    "u_register_days_log1p",
+    "i_video_duration_log1p",
+    "i_aspect_ratio",
+    "hist_ema_any_watch",
+    "hist_ema_watch_ratio",
+    "hist_ema_complete",
+    "hist_ema_long_view",
+    "hist_ema_rewatch",
+    "hist_ema_short_view",
+    "hist_ema_active_engagement",
+    "hist_user_cat1_ema_long_view",
+    "hist_cat1_recency",
+    "hist_cat_entropy_l2",
+    "hist_author_recency",
+    "hist_intersession_gap_hours",
+    "hist_prev_session_request_count"
+  ],
+  "targets": [
+    "y_complete",
+    "y_long_view",
+    "y_rewatch",
+    "y_short_view",
+    "is_like",
+    "is_follow",
+    "is_comment",
+    "is_forward",
+    "is_profile_enter",
+    "is_hate"
+  ],
+  "partition_contract": {
+    "timezone": "UTC+8",
+    "session_gap_ms": 600000,
+    "session_gap_rule": "new session iff consecutive block gap > 10 minutes",
+    "assignment_rule": "assign complete session by final-block timestamp",
+    "role_codes": {
+      "0": "mlp_train_apr08_11",
+      "1": "mlp_validation_apr12",
+      "2": "head_weight_train_apr13",
+      "3": "head_weight_validation_apr14",
+      "4": "selectivity_validation_apr15",
+      "5": "causal_apr16_21",
+      "6": "random_validation_apr22_may08"
+    },
+    "boundaries_local": [
+      "2022-04-12 00:00:00",
+      "2022-04-13 00:00:00",
+      "2022-04-14 00:00:00",
+      "2022-04-15 00:00:00",
+      "2022-04-16 00:00:00",
+      "2022-04-22 00:00:00",
+      "2022-05-09 00:00:00"
+    ]
+  },
+  "partition_rows_by_role": {
+    "mlp_train_apr08_11": 11629643,
+    "mlp_validation_apr12": 2842581,
+    "head_weight_train_apr13": 2831946,
+    "head_weight_validation_apr14": 2858772,
+    "selectivity_validation_apr15": 2804521,
+    "causal_apr16_21": 16876646,
+    "random_validation_apr22_may08": 0
+  },
+  "partition_sessions_by_role": {
+    "mlp_train_apr08_11": 117837,
+    "mlp_validation_apr12": 29174,
+    "head_weight_train_apr13": 28842,
+    "head_weight_validation_apr14": 29266,
+    "selectivity_validation_apr15": 29500,
+    "causal_apr16_21": 176091,
+    "random_validation_apr22_may08": 0
+  },
+  "train_rows": 11629643,
+  "validation_rows": 2842581,
+  "train_fraction": 0.8035836786384732,
+  "mlp_rows_fraction_of_preperiod_cache": 0.36322117279620936,
+  "continuous_center": {
+    "u_follow_user_num_log1p": -0.0025437328924355737,
+    "u_fans_user_num_log1p": 0.0014078249660554813,
+    "u_friend_user_num_log1p": 0.003604006858781252,
+    "u_register_days_log1p": 0.0008256958238473469,
+    "i_video_duration_log1p": 0.0045051613894804615,
+    "i_aspect_ratio": -0.0024196146779171253,
+    "hist_ema_any_watch": 0.7761945014306203,
+    "hist_ema_watch_ratio": 0.3577124070930277,
+    "hist_ema_complete": 0.12012999164105267,
+    "hist_ema_long_view": 0.20276113384158465,
+    "hist_ema_rewatch": 0.02024061431326972,
+    "hist_ema_short_view": 0.35637228881441113,
+    "hist_ema_active_engagement": 0.03953161669124362,
+    "hist_user_cat1_ema_long_view": 0.20073587708622395,
+    "hist_cat1_recency": 0.22462520626434754,
+    "hist_cat_entropy_l2": 3.097111602651506,
+    "hist_author_recency": 0.013230101006690798,
+    "hist_intersession_gap_hours": 0.6384230641450541,
+    "hist_prev_session_request_count": 24.993058858298575,
+    "ctx_time_sin": 0.0,
+    "ctx_time_cos": 0.0
+  },
+  "continuous_scale": {
+    "u_follow_user_num_log1p": 0.9987045691491891,
+    "u_fans_user_num_log1p": 0.9985246966074914,
+    "u_friend_user_num_log1p": 1.002553386795815,
+    "u_register_days_log1p": 0.9931515881662608,
+    "i_video_duration_log1p": 0.9944347378067584,
+    "i_aspect_ratio": 0.9790998810250957,
+    "hist_ema_any_watch": 0.2846296585599456,
+    "hist_ema_watch_ratio": 0.1909943020195951,
+    "hist_ema_complete": 0.10409949253593315,
+    "hist_ema_long_view": 0.14732698033088013,
+    "hist_ema_rewatch": 0.0381244101047779,
+    "hist_ema_short_view": 0.19978773818512333,
+    "hist_ema_active_engagement": 0.07299499754795374,
+    "hist_user_cat1_ema_long_view": 0.19089237658662642,
+    "hist_cat1_recency": 0.5050895741507602,
+    "hist_cat_entropy_l2": 0.36230251258621654,
+    "hist_author_recency": 0.12686324464757628,
+    "hist_intersession_gap_hours": 0.6015086673939521,
+    "hist_prev_session_request_count": 45.152006981674795,
+    "ctx_time_sin": 1.0,
+    "ctx_time_cos": 1.0
+  },
+  "target_statistics": {
+    "train": {
+      "y_complete": {
+        "valid": 10391486,
+        "positive": 939401,
+        "prevalence": 0.09040102637871042
+      },
+      "y_long_view": {
+        "valid": 11629643,
+        "positive": 1719939,
+        "prevalence": 0.14789267391956915
+      },
+      "y_rewatch": {
+        "valid": 10391486,
+        "positive": 156454,
+        "prevalence": 0.015055979481664124
+      },
+      "y_short_view": {
+        "valid": 11629643,
+        "positive": 6163780,
+        "prevalence": 0.530005951171502
+      },
+      "is_like": {
+        "valid": 11629643,
+        "positive": 90194,
+        "prevalence": 0.007755526115462014
+      },
+      "is_follow": {
+        "valid": 11629643,
+        "positive": 3764,
+        "prevalence": 0.0003236556788544584
+      },
+      "is_comment": {
+        "valid": 11629643,
+        "positive": 15981,
+        "prevalence": 0.0013741608405348298
+      },
+      "is_forward": {
+        "valid": 11629643,
+        "positive": 8350,
+        "prevalence": 0.0007179928051101827
+      },
+      "is_profile_enter": {
+        "valid": 11629643,
+        "positive": 122155,
+        "prevalence": 0.010503761809369384
+      },
+      "is_hate": {
+        "valid": 11629643,
+        "positive": 3900,
+        "prevalence": 0.00033534993292571403
+      }
+    },
+    "validation": {
+      "y_complete": {
+        "valid": 2549155,
+        "positive": 229239,
+        "prevalence": 0.08992744654601231
+      },
+      "y_long_view": {
+        "valid": 2842581,
+        "positive": 418481,
+        "prevalence": 0.1472186720448775
+      },
+      "y_rewatch": {
+        "valid": 2549155,
+        "positive": 39101,
+        "prevalence": 0.015338808350218013
+      },
+      "y_short_view": {
+        "valid": 2842581,
+        "positive": 1504177,
+        "prevalence": 0.5291588876447144
+      },
+      "is_like": {
+        "valid": 2842581,
+        "positive": 22113,
+        "prevalence": 0.007779197848715657
+      },
+      "is_follow": {
+        "valid": 2842581,
+        "positive": 965,
+        "prevalence": 0.0003394802118215805
+      },
+      "is_comment": {
+        "valid": 2842581,
+        "positive": 4018,
+        "prevalence": 0.0014135041358540002
+      },
+      "is_forward": {
+        "valid": 2842581,
+        "positive": 1921,
+        "prevalence": 0.000675794286952597
+      },
+      "is_profile_enter": {
+        "valid": 2842581,
+        "positive": 29006,
+        "prevalence": 0.010204106760722033
+      },
+      "is_hate": {
+        "valid": 2842581,
+        "positive": 1207,
+        "prevalence": 0.00042461410950118923
+      }
+    }
+  },
+  "head_loss_weights": {
+    "y_complete": 1.0,
+    "y_long_view": 1.0,
+    "y_rewatch": 1.0,
+    "y_short_view": 1.0,
+    "is_like": 1.0,
+    "is_follow": 1.0,
+    "is_comment": 1.0,
+    "is_forward": 1.0,
+    "is_profile_enter": 1.0,
+    "is_hate": 1.0
+  },
+  "positive_class_weights": {
+    "y_complete": 1.0,
+    "y_long_view": 1.0,
+    "y_rewatch": 1.0,
+    "y_short_view": 1.0,
+    "is_like": 1.0,
+    "is_follow": 1.0,
+    "is_comment": 1.0,
+    "is_forward": 1.0,
+    "is_profile_enter": 1.0,
+    "is_hate": 1.0
+  },
+  "seconds": 3.0533697605133057
+}

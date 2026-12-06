@@ -1,0 +1,9 @@
+{
+ "kind": "script",
+ "script": "${ROOT}/python_code_KuaiRand_full/kuairand_structural_eu_actions_expanded.py",
+ "args": [
+  "prepare",
+  "--processed-root",
+  "${ROOT}/overnight_runner/root/processed_data_KuaiRand"
+ ]
+}
