@@ -50,11 +50,28 @@ The regression specifications (fixed effects, controls, clustering, units) are w
 `python_code_KuaiRand_full/analyze_full_session_mean_eu_and_score_return.py` and
 `python_code_KuaiRand_full/analyze_first_k_daily_eu_score_remaining_positive_watch.py`.
 
+## Paper tables and figures
+
+Step 6 of `paper/run_all.sh` writes every table of the paper as LaTeX and draws Figure 3:
+
+| Paper item | Script | Output |
+|---|---|---|
+| Table 1 (reduced form) | `paper/make_paper_tables.py` | `results/paper_tables/table1_reduced_form.tex` |
+| Table 2 (completion, pooled and within duration bins) | `paper/make_paper_tables.py` | `results/paper_tables/table2_completion.tex` |
+| Figure 3 (EU's advantage on six engagement outcomes) | `paper/make_ope_figures.py` | `results/figures/ope_row1_like_hate_share.png`, `results/figures/ope_row2_profile_longview_shortview.png` |
+| Appendix G.1, Tables 5–13 (Top-q rates and differences, nine outcomes) | `paper/make_paper_tables.py` | `results/paper_tables/appendix_ope.tex` |
+| Appendix G.2, Tables 14–21 (duration mix, completion by duration bin, robustness, decomposition) | `paper/make_paper_tables.py` | `results/paper_tables/appendix_bins.tex` (counts quoted in the text are printed to `results/logs/paper_tables.log`) |
+| Appendix G.3, Table 22 (all reduced-form specifications) | `paper/make_paper_tables.py` | `results/paper_tables/appendix_rf_full.tex` |
+| Appendix G.4, Figure 4 (distributions of video duration, play duration, watch ratio) | `python paper/make_watch_distributions.py .` (needs the raw log in `KuaiRand-27K/data/`) | `results/figures/video_duration.png`, `play_duration.png`, `watch_ratio.png` |
+
+Figures 1 and 2 are schematic illustrations of the model, not results. Tables 3 and 4 list covariates and features.
+The LaTeX tables use the color macros defined in the paper's preamble and at the top of its appendix.
+
 ## Repository structure
 
 ```
 README.md, requirements.txt, requirements-pipeline.txt, DATA_MANIFEST.md
-paper/                        run_all.sh (quickstart) and the reduced-form re-estimation
+paper/                        run_all.sh (quickstart), the reduced-form re-estimation, and the scripts that write the paper's tables and figures
 evaluation/                   off-policy evaluation, duration-bin analysis, table generators, reduced-form wrappers
 python_code_KuaiRand_full/    the full pipeline: notebooks 01-13d, 18 and the modules/scripts they call
   baselines/                  D2Q, WTG/DVR, PDA: labels, training, full-catalog scoring

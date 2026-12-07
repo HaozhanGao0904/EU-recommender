@@ -1,0 +1,284 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{Duration of the videos each recommender selects. Upper panel: share (\%) of the selected exposures at Top 5\% in each duration bin (seconds). Lower panel: median duration (seconds) of the selected videos at each cutoff. For reference, the mean duration of the videos in the randomized log is 104~s.}
+\label{tab:duration-mix}
+\begin{tabular}{@{}l rrrrrrr@{}}
+\toprule
+ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Share of selected exposures at Top 5\% (\%)}}\\[1pt]
+$[0,7)$ & 0.7 & 9.3 & 0.0 & 0.2 & 0.0 & 0.2 & 8.8\\
+$[7,8)$ & 1.0 & 13.5 & 0.3 & 0.3 & 0.1 & 0.5 & 12.9\\
+$[8,9)$ & 1.4 & 13.3 & 0.5 & 0.6 & 0.2 & 0.6 & 12.8\\
+$[9,10)$ & 1.6 & 9.3 & 0.6 & 0.6 & 0.2 & 0.7 & 9.4\\
+$[10,11)$ & 2.3 & 12.6 & 1.0 & 0.6 & 0.4 & 0.9 & 12.3\\
+$[11,12)$ & 2.1 & 10.4 & 1.3 & 0.3 & 0.5 & 1.1 & 9.9\\
+$[12,14)$ & 3.9 & 12.4 & 1.8 & 1.1 & 0.8 & 1.5 & 12.5\\
+$[14,16)$ & 2.9 & 7.0 & 2.4 & 0.5 & 1.3 & 1.8 & 7.5\\
+$[16,20)$ & 6.4 & 6.9 & 5.7 & 1.6 & 3.9 & 4.0 & 6.9\\
+$[20,25)$ & 6.6 & 3.0 & 6.2 & 0.8 & 4.5 & 3.8 & 3.6\\
+$[25,30)$ & 5.7 & 0.9 & 5.3 & 1.3 & 4.1 & 2.9 & 1.3\\
+$[30,45)$ & 13.3 & 0.7 & 15.4 & 5.2 & 13.9 & 8.7 & 1.1\\
+$[45,60)$ & 7.7 & 0.2 & 11.4 & 0.7 & 11.0 & 6.8 & 0.2\\
+$[60,120)$ & 31.2 & 0.4 & 43.6 & 59.6 & 43.7 & 34.1 & 0.7\\
+$[120,\infty)$ & 13.1 & 0.1 & 4.4 & 26.6 & 15.2 & 32.4 & 0.1\\
+\addlinespace
+Under 20 s & 22.4 & 94.8 & 13.7 & 5.8 & 7.5 & 11.4 & 93.1\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Median duration of selected videos (s)}}\\[1pt]
+Top 0.5\% & 29.4 & 7.5 & 39.6 & 86.2 & 61.7 & 77.6 & 7.6\\
+Top 1\% & 32.1 & 8.2 & 43.1 & 86.9 & 62.4 & 79.4 & 8.3\\
+Top 2\% & 37.4 & 8.8 & 46.6 & 87.5 & 64.0 & 80.6 & 8.8\\
+Top 5\% & 49.0 & 10.3 & 56.6 & 88.6 & 67.3 & 84.8 & 10.4\\
+Top 10\% & 61.0 & 12.2 & 62.8 & 90.6 & 70.3 & 86.9 & 12.3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Completion rate (\%) of the selected exposures in each duration bin at Top 0.5\%. A dash marks fewer than 50 selected exposures. Each baseline's cell is shaded by EU minus that baseline in the bin, as in Table~\ref{tab:completion}; it is unshaded when EU has fewer than 50 selected exposures in the bin.}
+\label{tab:bins-q0.5}
+\begin{tabular}{@{}l ccccccc@{}}
+\toprule
+Duration (s) & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+$[0,7)$ & \rbin{white}{18.0} & \rbin{negNS}{22.1} & \rbin{white}{--} & \rbin{white}{--} & \rbin{white}{--} & \rbin{white}{--} & \rbin{negNS}{20.1}\\
+$[7,8)$ & \rbin{white}{32.8} & \rbin{posSig}{19.7} & \rbin{white}{--} & \rbin{white}{--} & \rbin{white}{--} & \rbin{white}{--} & \rbin{posSig}{18.7}\\
+$[8,9)$ & \rbin{white}{18.1} & \rbin{negNS}{18.7} & \rbin{white}{--} & \rbin{posSig}{9.7} & \rbin{white}{--} & \rbin{white}{--} & \rbin{posNS}{14.6}\\
+$[9,10)$ & \rbin{white}{14.2} & \rbin{posNS}{14.0} & \rbin{negSig}{26.7} & \rbin{posSig}{7.1} & \rbin{white}{--} & \rbin{negSig}{24.5} & \rbin{posNS}{13.3}\\
+$[10,11)$ & \rbin{white}{13.5} & \rbin{negNS}{14.4} & \rbin{negNS}{18.5} & \rbin{negNS}{15.7} & \rbin{white}{--} & \rbin{posNS}{11.1} & \rbin{negNS}{15.3}\\
+$[11,12)$ & \rbin{white}{16.7} & \rbin{posNS}{16.0} & \rbin{negSig}{23.4} & \rbin{white}{--} & \rbin{white}{--} & \rbin{posSig}{5.3} & \rbin{posNS}{11.7}\\
+$[12,14)$ & \rbin{white}{15.7} & \rbin{posNS}{12.7} & \rbin{negNS}{20.0} & \rbin{posNS}{14.9} & \rbin{white}{--} & \rbin{posSig}{4.7} & \rbin{posSig}{6.9}\\
+$[14,16)$ & \rbin{white}{18.7} & \rbin{white}{--} & \rbin{negNS}{21.4} & \rbin{white}{--} & \rbin{posSig}{5.0} & \rbin{posSig}{9.4} & \rbin{posNS}{18.4}\\
+$[16,20)$ & \rbin{white}{18.1} & \rbin{white}{--} & \rbin{posNS}{14.8} & \rbin{posSig}{9.9} & \rbin{posSig}{7.5} & \rbin{posSig}{6.8} & \rbin{white}{--}\\
+$[20,25)$ & \rbin{white}{10.1} & \rbin{white}{--} & \rbin{posNS}{7.8} & \rbin{white}{--} & \rbin{posNS}{7.0} & \rbin{posNS}{8.2} & \rbin{white}{--}\\
+$[25,30)$ & \rbin{white}{12.0} & \rbin{white}{--} & \rbin{posSig}{5.5} & \rbin{white}{--} & \rbin{posSig}{2.7} & \rbin{posSig}{4.0} & \rbin{white}{--}\\
+$[30,45)$ & \rbin{white}{11.2} & \rbin{white}{--} & \rbin{posSig}{5.9} & \rbin{posSig}{4.4} & \rbin{posSig}{5.8} & \rbin{posSig}{5.2} & \rbin{white}{--}\\
+$[45,60)$ & \rbin{white}{6.9} & \rbin{white}{--} & \rbin{posNS}{4.7} & \rbin{white}{--} & \rbin{posSig}{4.2} & \rbin{posSig}{4.1} & \rbin{white}{--}\\
+$[60,120)$ & \rbin{white}{6.6} & \rbin{white}{--} & \rbin{posSig}{2.8} & \rbin{posSig}{3.4} & \rbin{posSig}{3.3} & \rbin{posSig}{3.2} & \rbin{white}{--}\\
+$[120,\infty)$ & \rbin{white}{1.5} & \rbin{white}{--} & \rbin{posSig}{0.0} & \rbin{posNS}{0.9} & \rbin{posSig}{0.5} & \rbin{posNS}{0.7} & \rbin{white}{--}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Completion rate (\%) of the selected exposures in each duration bin at Top 1\%. A dash marks fewer than 50 selected exposures. Each baseline's cell is shaded by EU minus that baseline in the bin, as in Table~\ref{tab:completion}; it is unshaded when EU has fewer than 50 selected exposures in the bin.}
+\label{tab:bins-q1}
+\begin{tabular}{@{}l ccccccc@{}}
+\toprule
+Duration (s) & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+$[0,7)$ & \rbin{white}{23.7} & \rbin{posNS}{19.1} & \rbin{white}{--} & \rbin{white}{--} & \rbin{white}{--} & \rbin{white}{--} & \rbin{posNS}{18.3}\\
+$[7,8)$ & \rbin{white}{21.7} & \rbin{posNS}{17.3} & \rbin{white}{--} & \rbin{white}{--} & \rbin{white}{--} & \rbin{negSig}{32.9} & \rbin{posNS}{17.6}\\
+$[8,9)$ & \rbin{white}{20.0} & \rbin{posNS}{16.1} & \rbin{negSig}{29.5} & \rbin{posNS}{13.3} & \rbin{white}{--} & \rbin{posNS}{13.0} & \rbin{posSig}{14.1}\\
+$[9,10)$ & \rbin{white}{13.4} & \rbin{negNS}{13.4} & \rbin{negSig}{26.9} & \rbin{posSig}{7.7} & \rbin{white}{--} & \rbin{negNS}{15.6} & \rbin{posNS}{12.4}\\
+$[10,11)$ & \rbin{white}{16.9} & \rbin{posNS}{15.7} & \rbin{posNS}{16.0} & \rbin{posSig}{10.5} & \rbin{posNS}{10.9} & \rbin{posSig}{8.7} & \rbin{posNS}{14.3}\\
+$[11,12)$ & \rbin{white}{17.1} & \rbin{posNS}{16.2} & \rbin{negNS}{20.9} & \rbin{white}{--} & \rbin{posNS}{10.0} & \rbin{posSig}{8.5} & \rbin{posSig}{12.9}\\
+$[12,14)$ & \rbin{white}{13.8} & \rbin{posNS}{12.5} & \rbin{negNS}{17.7} & \rbin{posNS}{12.7} & \rbin{posSig}{6.8} & \rbin{posSig}{8.2} & \rbin{posSig}{8.6}\\
+$[14,16)$ & \rbin{white}{17.6} & \rbin{posSig}{9.1} & \rbin{negNS}{19.0} & \rbin{posSig}{9.4} & \rbin{posSig}{6.2} & \rbin{posSig}{7.3} & \rbin{posSig}{12.8}\\
+$[16,20)$ & \rbin{white}{16.2} & \rbin{posNS}{10.7} & \rbin{posNS}{14.5} & \rbin{posSig}{10.9} & \rbin{posSig}{7.0} & \rbin{posSig}{6.7} & \rbin{posSig}{7.7}\\
+$[20,25)$ & \rbin{white}{10.4} & \rbin{white}{--} & \rbin{posNS}{8.8} & \rbin{posNS}{7.9} & \rbin{posSig}{6.8} & \rbin{posSig}{6.8} & \rbin{posSig}{1.6}\\
+$[25,30)$ & \rbin{white}{11.3} & \rbin{white}{--} & \rbin{posSig}{7.0} & \rbin{posNS}{9.2} & \rbin{posSig}{3.3} & \rbin{posSig}{4.9} & \rbin{white}{--}\\
+$[30,45)$ & \rbin{white}{10.1} & \rbin{white}{--} & \rbin{posSig}{6.0} & \rbin{posSig}{7.6} & \rbin{posSig}{4.7} & \rbin{posSig}{6.3} & \rbin{white}{--}\\
+$[45,60)$ & \rbin{white}{6.1} & \rbin{white}{--} & \rbin{posSig}{4.0} & \rbin{negNS}{12.7} & \rbin{posSig}{3.9} & \rbin{posNS}{4.4} & \rbin{white}{--}\\
+$[60,120)$ & \rbin{white}{5.6} & \rbin{white}{--} & \rbin{posSig}{2.4} & \rbin{posSig}{3.2} & \rbin{posSig}{3.5} & \rbin{posSig}{2.6} & \rbin{white}{--}\\
+$[120,\infty)$ & \rbin{white}{0.9} & \rbin{white}{--} & \rbin{posNS}{0.7} & \rbin{negNS}{1.4} & \rbin{posNS}{0.4} & \rbin{negNS}{0.9} & \rbin{white}{--}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Completion rate (\%) of the selected exposures in each duration bin at Top 2\%. A dash marks fewer than 50 selected exposures. Each baseline's cell is shaded by EU minus that baseline in the bin, as in Table~\ref{tab:completion}; it is unshaded when EU has fewer than 50 selected exposures in the bin.}
+\label{tab:bins-q2}
+\begin{tabular}{@{}l ccccccc@{}}
+\toprule
+Duration (s) & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+$[0,7)$ & \rbin{white}{21.2} & \rbin{posNS}{17.3} & \rbin{white}{--} & \rbin{posNS}{14.5} & \rbin{white}{--} & \rbin{white}{--} & \rbin{posNS}{17.0}\\
+$[7,8)$ & \rbin{white}{18.8} & \rbin{posNS}{15.4} & \rbin{negSig}{45.3} & \rbin{negSig}{28.4} & \rbin{white}{--} & \rbin{negSig}{27.3} & \rbin{posNS}{15.6}\\
+$[8,9)$ & \rbin{white}{19.0} & \rbin{posSig}{14.5} & \rbin{negSig}{26.7} & \rbin{posSig}{13.4} & \rbin{white}{--} & \rbin{posNS}{13.9} & \rbin{posSig}{13.5}\\
+$[9,10)$ & \rbin{white}{14.4} & \rbin{posNS}{12.7} & \rbin{negSig}{24.0} & \rbin{posSig}{9.0} & \rbin{white}{--} & \rbin{posNS}{12.9} & \rbin{posNS}{12.2}\\
+$[10,11)$ & \rbin{white}{18.3} & \rbin{posNS}{16.2} & \rbin{posNS}{16.2} & \rbin{posSig}{9.3} & \rbin{posSig}{9.8} & \rbin{posSig}{9.3} & \rbin{posSig}{15.0}\\
+$[11,12)$ & \rbin{white}{15.5} & \rbin{posNS}{13.7} & \rbin{negSig}{20.4} & \rbin{posSig}{6.1} & \rbin{posSig}{7.5} & \rbin{posSig}{6.2} & \rbin{posSig}{12.0}\\
+$[12,14)$ & \rbin{white}{15.3} & \rbin{posNS}{14.2} & \rbin{posNS}{14.6} & \rbin{posSig}{10.2} & \rbin{posSig}{6.5} & \rbin{posSig}{9.0} & \rbin{posSig}{11.0}\\
+$[14,16)$ & \rbin{white}{15.1} & \rbin{posSig}{11.8} & \rbin{negNS}{17.7} & \rbin{posNS}{10.2} & \rbin{posSig}{7.7} & \rbin{posSig}{9.0} & \rbin{posSig}{11.3}\\
+$[16,20)$ & \rbin{white}{15.1} & \rbin{posSig}{10.4} & \rbin{posNS}{13.8} & \rbin{posSig}{10.7} & \rbin{posSig}{6.5} & \rbin{posSig}{6.0} & \rbin{posSig}{8.3}\\
+$[20,25)$ & \rbin{white}{10.3} & \rbin{posSig}{3.1} & \rbin{posNS}{9.1} & \rbin{posNS}{9.2} & \rbin{posSig}{5.8} & \rbin{posSig}{8.1} & \rbin{posSig}{5.5}\\
+$[25,30)$ & \rbin{white}{10.9} & \rbin{white}{--} & \rbin{posSig}{7.0} & \rbin{posNS}{8.9} & \rbin{posSig}{4.0} & \rbin{posSig}{5.6} & \rbin{posSig}{1.3}\\
+$[30,45)$ & \rbin{white}{9.7} & \rbin{white}{--} & \rbin{posSig}{6.5} & \rbin{posSig}{7.2} & \rbin{posSig}{4.9} & \rbin{posSig}{5.7} & \rbin{posSig}{2.6}\\
+$[45,60)$ & \rbin{white}{6.1} & \rbin{white}{--} & \rbin{posSig}{3.7} & \rbin{negNS}{9.9} & \rbin{posSig}{3.8} & \rbin{posSig}{3.6} & \rbin{white}{--}\\
+$[60,120)$ & \rbin{white}{5.0} & \rbin{white}{--} & \rbin{posSig}{2.5} & \rbin{posSig}{3.2} & \rbin{posSig}{3.3} & \rbin{posSig}{2.5} & \rbin{posSig}{0.0}\\
+$[120,\infty)$ & \rbin{white}{1.2} & \rbin{white}{--} & \rbin{posNS}{0.8} & \rbin{negNS}{1.3} & \rbin{posNS}{0.8} & \rbin{posNS}{0.9} & \rbin{white}{--}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Completion rate (\%) of the selected exposures in each duration bin at Top 5\%. A dash marks fewer than 50 selected exposures. Each baseline's cell is shaded by EU minus that baseline in the bin, as in Table~\ref{tab:completion}; it is unshaded when EU has fewer than 50 selected exposures in the bin.}
+\label{tab:bins-q5}
+\begin{tabular}{@{}l ccccccc@{}}
+\toprule
+Duration (s) & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+$[0,7)$ & \rbin{white}{22.3} & \rbin{posSig}{15.8} & \rbin{white}{--} & \rbin{posSig}{13.7} & \rbin{white}{--} & \rbin{posNS}{16.5} & \rbin{posSig}{15.9}\\
+$[7,8)$ & \rbin{white}{17.0} & \rbin{posSig}{13.1} & \rbin{negSig}{42.9} & \rbin{negNS}{19.5} & \rbin{negSig}{28.6} & \rbin{negNS}{21.3} & \rbin{posSig}{13.3}\\
+$[8,9)$ & \rbin{white}{19.6} & \rbin{posSig}{12.6} & \rbin{negSig}{27.7} & \rbin{posSig}{11.9} & \rbin{posSig}{13.6} & \rbin{posNS}{15.9} & \rbin{posSig}{12.8}\\
+$[9,10)$ & \rbin{white}{14.7} & \rbin{posSig}{12.1} & \rbin{negSig}{22.6} & \rbin{posSig}{9.0} & \rbin{posNS}{14.2} & \rbin{posNS}{11.7} & \rbin{posSig}{11.7}\\
+$[10,11)$ & \rbin{white}{17.0} & \rbin{posSig}{14.7} & \rbin{negNS}{19.2} & \rbin{posSig}{7.5} & \rbin{posSig}{8.2} & \rbin{posSig}{11.3} & \rbin{posSig}{14.4}\\
+$[11,12)$ & \rbin{white}{14.0} & \rbin{posSig}{11.7} & \rbin{negSig}{19.0} & \rbin{posSig}{6.5} & \rbin{posSig}{6.6} & \rbin{posSig}{8.5} & \rbin{posSig}{11.8}\\
+$[12,14)$ & \rbin{white}{15.8} & \rbin{posSig}{12.9} & \rbin{negNS}{16.4} & \rbin{posSig}{8.1} & \rbin{posSig}{8.9} & \rbin{posSig}{9.1} & \rbin{posSig}{11.7}\\
+$[14,16)$ & \rbin{white}{13.2} & \rbin{posSig}{10.6} & \rbin{negSig}{16.4} & \rbin{posNS}{10.9} & \rbin{posSig}{7.5} & \rbin{posSig}{8.6} & \rbin{posSig}{9.5}\\
+$[16,20)$ & \rbin{white}{13.7} & \rbin{posSig}{9.5} & \rbin{posNS}{13.3} & \rbin{posSig}{8.3} & \rbin{posSig}{5.9} & \rbin{posSig}{6.4} & \rbin{posSig}{8.7}\\
+$[20,25)$ & \rbin{white}{9.0} & \rbin{posSig}{5.3} & \rbin{negNS}{9.6} & \rbin{posNS}{7.4} & \rbin{posSig}{5.5} & \rbin{posNS}{8.9} & \rbin{posSig}{6.1}\\
+$[25,30)$ & \rbin{white}{9.5} & \rbin{posSig}{4.1} & \rbin{posSig}{6.5} & \rbin{posSig}{7.1} & \rbin{posSig}{4.6} & \rbin{posSig}{5.1} & \rbin{posSig}{6.3}\\
+$[30,45)$ & \rbin{white}{8.7} & \rbin{posSig}{1.9} & \rbin{posSig}{6.3} & \rbin{posSig}{6.9} & \rbin{posSig}{5.3} & \rbin{posSig}{5.3} & \rbin{posSig}{4.2}\\
+$[45,60)$ & \rbin{white}{5.4} & \rbin{posSig}{0.0} & \rbin{posSig}{3.4} & \rbin{posNS}{5.2} & \rbin{posSig}{3.7} & \rbin{posSig}{3.5} & \rbin{posSig}{1.6}\\
+$[60,120)$ & \rbin{white}{4.4} & \rbin{posSig}{1.5} & \rbin{posSig}{2.6} & \rbin{posSig}{3.1} & \rbin{posSig}{3.3} & \rbin{posSig}{2.6} & \rbin{posSig}{0.3}\\
+$[120,\infty)$ & \rbin{white}{1.2} & \rbin{white}{--} & \rbin{posNS}{1.1} & \rbin{negSig}{1.5} & \rbin{posSig}{0.8} & \rbin{posSig}{0.9} & \rbin{posSig}{0.0}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Completion rate (\%) of the selected exposures in each duration bin at Top 10\%. A dash marks fewer than 50 selected exposures. Each baseline's cell is shaded by EU minus that baseline in the bin, as in Table~\ref{tab:completion}; it is unshaded when EU has fewer than 50 selected exposures in the bin.}
+\label{tab:bins-q10}
+\begin{tabular}{@{}l ccccccc@{}}
+\toprule
+Duration (s) & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+$[0,7)$ & \rbin{white}{21.7} & \rbin{posSig}{15.5} & \rbin{negSig}{45.5} & \rbin{posSig}{12.7} & \rbin{white}{--} & \rbin{posNS}{19.5} & \rbin{posSig}{15.5}\\
+$[7,8)$ & \rbin{white}{16.5} & \rbin{posSig}{12.1} & \rbin{negSig}{40.0} & \rbin{posNS}{15.3} & \rbin{negNS}{20.8} & \rbin{posNS}{16.1} & \rbin{posSig}{12.2}\\
+$[8,9)$ & \rbin{white}{18.0} & \rbin{posSig}{12.0} & \rbin{negSig}{26.1} & \rbin{posSig}{11.6} & \rbin{posSig}{11.5} & \rbin{posSig}{15.0} & \rbin{posSig}{12.2}\\
+$[9,10)$ & \rbin{white}{14.6} & \rbin{posSig}{10.6} & \rbin{negSig}{23.7} & \rbin{posSig}{9.1} & \rbin{posNS}{11.1} & \rbin{posSig}{11.3} & \rbin{posSig}{10.8}\\
+$[10,11)$ & \rbin{white}{16.5} & \rbin{posSig}{13.1} & \rbin{negSig}{19.9} & \rbin{posSig}{8.9} & \rbin{posSig}{7.6} & \rbin{posSig}{10.9} & \rbin{posSig}{12.7}\\
+$[11,12)$ & \rbin{white}{14.1} & \rbin{posSig}{10.5} & \rbin{negSig}{17.7} & \rbin{posSig}{8.9} & \rbin{posSig}{8.3} & \rbin{posSig}{9.4} & \rbin{posSig}{10.4}\\
+$[12,14)$ & \rbin{white}{14.5} & \rbin{posSig}{10.8} & \rbin{negSig}{16.1} & \rbin{posSig}{9.4} & \rbin{posSig}{8.2} & \rbin{posSig}{9.3} & \rbin{posSig}{10.3}\\
+$[14,16)$ & \rbin{white}{11.6} & \rbin{posSig}{10.2} & \rbin{negSig}{14.7} & \rbin{posNS}{11.2} & \rbin{posSig}{7.2} & \rbin{posSig}{7.9} & \rbin{posSig}{9.8}\\
+$[16,20)$ & \rbin{white}{12.2} & \rbin{posSig}{9.4} & \rbin{negNS}{12.2} & \rbin{posSig}{8.1} & \rbin{posSig}{6.6} & \rbin{posSig}{6.3} & \rbin{posSig}{8.8}\\
+$[20,25)$ & \rbin{white}{8.4} & \rbin{posSig}{6.4} & \rbin{negNS}{9.1} & \rbin{posNS}{7.5} & \rbin{posSig}{5.6} & \rbin{posNS}{8.2} & \rbin{posSig}{6.7}\\
+$[25,30)$ & \rbin{white}{8.1} & \rbin{posSig}{5.2} & \rbin{posSig}{7.1} & \rbin{posSig}{6.3} & \rbin{posSig}{4.6} & \rbin{posSig}{6.0} & \rbin{posSig}{6.0}\\
+$[30,45)$ & \rbin{white}{7.3} & \rbin{posSig}{3.9} & \rbin{posSig}{6.1} & \rbin{posSig}{6.3} & \rbin{posSig}{5.4} & \rbin{posSig}{5.4} & \rbin{posSig}{4.7}\\
+$[45,60)$ & \rbin{white}{4.9} & \rbin{posSig}{1.6} & \rbin{posSig}{3.4} & \rbin{negNS}{5.5} & \rbin{posSig}{3.9} & \rbin{posSig}{3.7} & \rbin{posSig}{2.0}\\
+$[60,120)$ & \rbin{white}{3.8} & \rbin{posSig}{0.7} & \rbin{posSig}{2.6} & \rbin{posSig}{3.0} & \rbin{posSig}{3.2} & \rbin{posSig}{2.7} & \rbin{posSig}{1.4}\\
+$[120,\infty)$ & \rbin{white}{1.4} & \rbin{posSig}{0.0} & \rbin{posNS}{1.3} & \rbin{negNS}{1.4} & \rbin{posSig}{1.1} & \rbin{posSig}{0.9} & \rbin{posSig}{0.0}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\caption{Within-bin completion difference, EU minus each baseline (percentage points), with 90\% confidence intervals, under two weightings and two binnings (Appendix~\ref{app:bins}). The first column is the right panel of Table~\ref{tab:completion}. Shading as in Table~\ref{tab:completion}.}
+\label{tab:bins-std}
+\begin{tabular}{@{}ll cccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{15 bins} & \multicolumn{2}{c}{5 coarse bins}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Baseline & $q$ (\%) & Baseline's mix & EU's mix & Baseline's mix & EU's mix\\
+\midrule
+Compl. & 0.5 & \cil{posNS}{+2.17}{-1.40}{6.27} & \cil{posNS}{+1.30}{-1.61}{4.29} & \cil{negNS}{-0.15}{-2.85}{2.89} & \cil{posNS}{+1.55}{-0.71}{3.98}\\
+ & 1 & \cil{posSig}{+3.23}{0.98}{5.30} & \cil{posSig}{+3.64}{1.61}{5.78} & \cil{posNS}{+1.74}{-0.20}{3.47} & \cil{posSig}{+1.49}{0.13}{2.85}\\
+ & 2 & \cil{posSig}{+3.07}{1.65}{4.44} & \cil{posSig}{+3.90}{2.92}{4.87} & \cil{posSig}{+2.27}{1.03}{3.54} & \cil{posSig}{+4.11}{2.97}{5.06}\\
+ & 5 & \cil{posSig}{+3.90}{3.26}{4.60} & \cil{posSig}{+4.08}{3.45}{4.65} & \cil{posSig}{+3.37}{2.77}{3.98} & \cil{posSig}{+3.56}{3.00}{4.08}\\
+ & 10 & \cil{posSig}{+3.54}{3.17}{3.93} & \cil{posSig}{+2.81}{2.57}{3.04} & \cil{posSig}{+3.17}{2.80}{3.52} & \cil{posSig}{+2.51}{2.26}{2.72}\\
+\addlinespace[2pt]
+D2Q & 0.5 & \cil{posSig}{+2.55}{1.64}{3.54} & \cil{posSig}{+1.72}{0.68}{2.76} & \cil{posSig}{+2.33}{1.41}{3.31} & \cil{posSig}{+1.08}{0.04}{2.19}\\
+ & 1 & \cil{posSig}{+2.12}{1.50}{2.74} & \cil{posSig}{+1.18}{0.42}{1.90} & \cil{posSig}{+2.04}{1.39}{2.64} & \cil{posSig}{+0.84}{0.05}{1.59}\\
+ & 2 & \cil{posSig}{+1.85}{1.42}{2.27} & \cil{posSig}{+1.00}{0.53}{1.51} & \cil{posSig}{+1.89}{1.46}{2.33} & \cil{posSig}{+1.02}{0.53}{1.52}\\
+ & 5 & \cil{posSig}{+1.19}{0.95}{1.44} & \cil{posSig}{+0.42}{0.13}{0.71} & \cil{posSig}{+1.23}{0.99}{1.49} & \cil{posSig}{+0.52}{0.25}{0.81}\\
+ & 10 & \cil{posSig}{+0.59}{0.44}{0.73} & \cil{negNS}{-0.13}{-0.32}{0.04} & \cil{posSig}{+0.65}{0.50}{0.79} & \cil{posNS}{+0.10}{-0.09}{0.27}\\
+\addlinespace[2pt]
+D2Q-w & 0.5 & \cil{posSig}{+3.15}{2.07}{4.24} & \cil{posSig}{+4.30}{2.79}{5.80} & \cil{posSig}{+3.21}{2.36}{4.24} & \cil{posSig}{+4.42}{3.15}{5.87}\\
+ & 1 & \cil{posSig}{+2.10}{1.48}{2.81} & \cil{posSig}{+2.28}{1.14}{3.41} & \cil{posSig}{+2.21}{1.59}{2.88} & \cil{posSig}{+3.10}{2.17}{4.01}\\
+ & 2 & \cil{posSig}{+1.71}{1.29}{2.13} & \cil{posSig}{+2.23}{1.44}{2.90} & \cil{posSig}{+1.88}{1.50}{2.29} & \cil{posSig}{+2.87}{2.23}{3.45}\\
+ & 5 & \cil{posSig}{+1.14}{0.94}{1.34} & \cil{posSig}{+2.15}{1.77}{2.51} & \cil{posSig}{+1.25}{1.06}{1.46} & \cil{posSig}{+2.36}{2.06}{2.66}\\
+ & 10 & \cil{posSig}{+0.77}{0.65}{0.89} & \cil{posSig}{+1.30}{1.08}{1.51} & \cil{posSig}{+0.89}{0.78}{1.00} & \cil{posSig}{+1.55}{1.37}{1.73}\\
+\addlinespace[2pt]
+WTG & 0.5 & \cil{posSig}{+4.01}{3.21}{4.92} & \cil{posSig}{+5.47}{4.49}{6.53} & \cil{posSig}{+3.97}{3.15}{4.83} & \cil{posSig}{+5.56}{4.51}{6.61}\\
+ & 1 & \cil{posSig}{+3.32}{2.75}{3.89} & \cil{posSig}{+4.78}{4.00}{5.55} & \cil{posSig}{+3.25}{2.68}{3.84} & \cil{posSig}{+3.82}{2.84}{4.71}\\
+ & 2 & \cil{posSig}{+2.91}{2.55}{3.29} & \cil{posSig}{+4.21}{3.72}{4.70} & \cil{posSig}{+2.91}{2.53}{3.29} & \cil{posSig}{+3.73}{3.10}{4.28}\\
+ & 5 & \cil{posSig}{+2.05}{1.85}{2.25} & \cil{posSig}{+2.76}{2.46}{3.01} & \cil{posSig}{+2.09}{1.89}{2.29} & \cil{posSig}{+2.85}{2.54}{3.12}\\
+ & 10 & \cil{posSig}{+1.33}{1.20}{1.45} & \cil{posSig}{+1.86}{1.68}{2.04} & \cil{posSig}{+1.39}{1.25}{1.52} & \cil{posSig}{+1.95}{1.78}{2.13}\\
+\addlinespace[2pt]
+DVR & 0.5 & \cil{posSig}{+3.56}{2.74}{4.32} & \cil{posSig}{+5.21}{4.12}{6.22} & \cil{posSig}{+3.42}{2.59}{4.19} & \cil{posSig}{+4.78}{3.70}{5.89}\\
+ & 1 & \cil{posSig}{+2.78}{2.27}{3.32} & \cil{posSig}{+4.21}{3.41}{4.98} & \cil{posSig}{+2.82}{2.33}{3.33} & \cil{posSig}{+4.30}{3.52}{5.06}\\
+ & 2 & \cil{posSig}{+2.59}{2.26}{2.91} & \cil{posSig}{+3.77}{3.31}{4.25} & \cil{posSig}{+2.65}{2.30}{2.98} & \cil{posSig}{+3.83}{3.39}{4.30}\\
+ & 5 & \cil{posSig}{+1.89}{1.70}{2.08} & \cil{posSig}{+2.65}{2.40}{2.93} & \cil{posSig}{+1.93}{1.74}{2.12} & \cil{posSig}{+2.71}{2.46}{2.98}\\
+ & 10 & \cil{posSig}{+1.29}{1.17}{1.41} & \cil{posSig}{+1.72}{1.57}{1.89} & \cil{posSig}{+1.33}{1.20}{1.45} & \cil{posSig}{+1.78}{1.63}{1.95}\\
+\addlinespace[2pt]
+PDA & 0.5 & \cil{posSig}{+4.05}{0.47}{8.12} & \cil{posSig}{+3.72}{1.24}{6.08} & \cil{posNS}{+1.86}{-0.74}{4.82} & \cil{posSig}{+3.68}{1.57}{5.80}\\
+ & 1 & \cil{posSig}{+4.39}{2.11}{6.44} & \cil{posSig}{+6.02}{4.46}{7.41} & \cil{posSig}{+2.96}{1.13}{4.61} & \cil{posSig}{+6.34}{4.89}{7.38}\\
+ & 2 & \cil{posSig}{+3.95}{2.63}{5.35} & \cil{posSig}{+5.58}{4.84}{6.31} & \cil{posSig}{+3.17}{2.00}{4.34} & \cil{posSig}{+4.84}{4.15}{5.50}\\
+ & 5 & \cil{posSig}{+4.11}{3.51}{4.78} & \cil{posSig}{+3.62}{3.27}{3.96} & \cil{posSig}{+3.62}{3.04}{4.19} & \cil{posSig}{+3.22}{2.88}{3.54}\\
+ & 10 & \cil{posSig}{+3.62}{3.27}{4.00} & \cil{posSig}{+2.46}{2.22}{2.68} & \cil{posSig}{+3.25}{2.91}{3.61} & \cil{posSig}{+2.22}{1.96}{2.42}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Decomposition of the pooled completion gap, EU minus each baseline (percentage points), into a composition term and a within-bin term \citep{kitagawa1955components} over the 15 duration bins, with 90\% confidence intervals (Appendix~\ref{app:bins}). The pooled gap and the within-bin term are shaded as in Table~\ref{tab:completion}; the composition term, which reflects only the duration mix, is unshaded. $\ddagger$: some bins have no selected exposures for the baseline, so the two terms do not add up to the pooled gap.}
+\label{tab:bins-decomp}
+\begin{tabular}{@{}ll ccc@{}}
+\toprule
+Baseline & $q$ (\%) & Pooled gap & Composition & Within-bin\\
+\midrule
+Compl. & 0.5$^{\ddagger}$ & \cil{negSig}{-7.45}{-8.58}{-6.26} & \cil{white}{-8.67}{-13.91}{-4.21} & \cil{negNS}{-0.14}{-4.59}{4.51}\\
+ & 1 & \cil{negSig}{-6.08}{-6.91}{-5.37} & \cil{white}{-8.92}{-11.12}{-6.27} & \cil{posNS}{+2.84}{-0.01}{4.94}\\
+ & 2 & \cil{negSig}{-5.45}{-5.98}{-4.99} & \cil{white}{-9.30}{-10.09}{-8.52} & \cil{posSig}{+3.85}{2.91}{4.71}\\
+ & 5 & \cil{negSig}{-4.71}{-5.00}{-4.43} & \cil{white}{-8.51}{-8.98}{-8.06} & \cil{posSig}{+3.80}{3.33}{4.27}\\
+ & 10 & \cil{negSig}{-4.04}{-4.22}{-3.86} & \cil{white}{-7.22}{-7.46}{-6.99} & \cil{posSig}{+3.18}{2.91}{3.43}\\
+\addlinespace[2pt]
+D2Q & 0.5 & \cil{posSig}{+3.33}{2.34}{4.29} & \cil{white}{+2.05}{1.28}{2.42} & \cil{posSig}{+1.28}{0.33}{2.46}\\
+ & 1 & \cil{posSig}{+3.13}{2.45}{3.78} & \cil{white}{+1.97}{1.57}{2.36} & \cil{posSig}{+1.17}{0.40}{1.89}\\
+ & 2 & \cil{posSig}{+2.71}{2.28}{3.14} & \cil{white}{+1.44}{1.18}{1.70} & \cil{posSig}{+1.27}{0.76}{1.73}\\
+ & 5 & \cil{posSig}{+1.85}{1.61}{2.09} & \cil{white}{+1.11}{1.00}{1.23} & \cil{posSig}{+0.74}{0.47}{1.02}\\
+ & 10 & \cil{posSig}{+1.11}{0.97}{1.25} & \cil{white}{+0.88}{0.81}{0.96} & \cil{posSig}{+0.23}{0.06}{0.38}\\
+\addlinespace[2pt]
+D2Q-w & 0.5 & \cil{posSig}{+7.30}{6.46}{8.26} & \cil{white}{+3.95}{3.10}{4.80} & \cil{posSig}{+3.35}{2.24}{4.58}\\
+ & 1 & \cil{posSig}{+6.29}{5.63}{6.87} & \cil{white}{+4.10}{3.53}{4.64} & \cil{posSig}{+2.19}{1.44}{3.01}\\
+ & 2 & \cil{posSig}{+5.56}{5.14}{5.98} & \cil{white}{+3.59}{3.23}{3.95} & \cil{posSig}{+1.97}{1.45}{2.47}\\
+ & 5 & \cil{posSig}{+4.25}{4.01}{4.50} & \cil{white}{+2.61}{2.44}{2.79} & \cil{posSig}{+1.65}{1.40}{1.90}\\
+ & 10 & \cil{posSig}{+3.13}{2.98}{3.28} & \cil{white}{+2.09}{2.00}{2.21} & \cil{posSig}{+1.04}{0.87}{1.19}\\
+\addlinespace[2pt]
+WTG & 0.5 & \cil{posSig}{+7.28}{6.29}{8.26} & \cil{white}{+2.78}{2.26}{3.27} & \cil{posSig}{+4.50}{3.52}{5.47}\\
+ & 1 & \cil{posSig}{+6.44}{5.82}{7.06} & \cil{white}{+3.11}{2.45}{3.65} & \cil{posSig}{+3.34}{2.56}{4.19}\\
+ & 2 & \cil{posSig}{+5.48}{5.06}{5.90} & \cil{white}{+2.21}{1.93}{2.53} & \cil{posSig}{+3.26}{2.78}{3.73}\\
+ & 5 & \cil{posSig}{+3.92}{3.68}{4.14} & \cil{white}{+1.53}{1.41}{1.68} & \cil{posSig}{+2.38}{2.13}{2.61}\\
+ & 10 & \cil{posSig}{+2.63}{2.48}{2.78} & \cil{white}{+1.03}{0.96}{1.11} & \cil{posSig}{+1.60}{1.44}{1.76}\\
+\addlinespace[2pt]
+DVR & 0.5 & \cil{posSig}{+7.37}{6.48}{8.35} & \cil{white}{+3.06}{2.68}{3.48} & \cil{posSig}{+4.31}{3.35}{5.19}\\
+ & 1 & \cil{posSig}{+6.54}{5.90}{7.15} & \cil{white}{+2.95}{2.68}{3.20} & \cil{posSig}{+3.59}{2.98}{4.23}\\
+ & 2 & \cil{posSig}{+5.70}{5.33}{6.08} & \cil{white}{+2.50}{2.33}{2.68} & \cil{posSig}{+3.20}{2.81}{3.60}\\
+ & 5 & \cil{posSig}{+4.20}{3.98}{4.43} & \cil{white}{+1.93}{1.84}{2.03} & \cil{posSig}{+2.27}{2.05}{2.50}\\
+ & 10 & \cil{posSig}{+2.92}{2.77}{3.08} & \cil{white}{+1.41}{1.35}{1.47} & \cil{posSig}{+1.51}{1.38}{1.65}\\
+\addlinespace[2pt]
+PDA & 0.5 & \cil{negSig}{-5.28}{-6.40}{-4.10} & \cil{white}{-11.37}{-13.39}{-9.65} & \cil{posSig}{+6.08}{4.09}{8.23}\\
+ & 1 & \cil{negSig}{-4.77}{-5.54}{-4.01} & \cil{white}{-10.21}{-11.36}{-9.02} & \cil{posSig}{+5.44}{4.13}{6.67}\\
+ & 2 & \cil{negSig}{-4.44}{-4.94}{-3.95} & \cil{white}{-9.01}{-9.74}{-8.28} & \cil{posSig}{+4.57}{3.75}{5.41}\\
+ & 5 & \cil{negSig}{-4.29}{-4.57}{-4.03} & \cil{white}{-8.15}{-8.57}{-7.78} & \cil{posSig}{+3.87}{3.48}{4.26}\\
+ & 10 & \cil{negSig}{-3.85}{-4.02}{-3.67} & \cil{white}{-6.89}{-7.15}{-6.65} & \cil{posSig}{+3.04}{2.79}{3.30}\\
+\bottomrule
+\end{tabular}
+\end{table}
+

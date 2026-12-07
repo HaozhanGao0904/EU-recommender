@@ -1,0 +1,315 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Likes: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 0.445\%.}
+\label{tab:ope-like}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{0.690}{0.480}{0.905} & \cic{white}{0.414}{0.273}{0.583} & \cic{white}{0.565}{0.390}{0.766} & \cic{white}{0.455}{0.298}{0.623} & \cic{white}{0.539}{0.378}{0.729} & \cic{white}{0.571}{0.406}{0.744} & \cic{white}{0.549}{0.366}{0.743}\\
+1 & \cic{white}{0.578}{0.450}{0.737} & \cic{white}{0.496}{0.386}{0.627} & \cic{white}{0.553}{0.444}{0.687} & \cic{white}{0.471}{0.354}{0.599} & \cic{white}{0.531}{0.412}{0.657} & \cic{white}{0.494}{0.377}{0.608} & \cic{white}{0.658}{0.524}{0.804}\\
+2 & \cic{white}{0.609}{0.512}{0.719} & \cic{white}{0.510}{0.434}{0.602} & \cic{white}{0.510}{0.419}{0.604} & \cic{white}{0.486}{0.402}{0.585} & \cic{white}{0.507}{0.418}{0.593} & \cic{white}{0.461}{0.379}{0.549} & \cic{white}{0.546}{0.459}{0.641}\\
+5 & \cic{white}{0.546}{0.477}{0.618} & \cic{white}{0.579}{0.511}{0.650} & \cic{white}{0.502}{0.440}{0.567} & \cic{white}{0.485}{0.420}{0.552} & \cic{white}{0.418}{0.363}{0.478} & \cic{white}{0.442}{0.386}{0.497} & \cic{white}{0.555}{0.489}{0.625}\\
+10 & \cic{white}{0.517}{0.467}{0.572} & \cic{white}{0.581}{0.525}{0.643} & \cic{white}{0.494}{0.445}{0.548} & \cic{white}{0.465}{0.416}{0.517} & \cic{white}{0.442}{0.398}{0.494} & \cic{white}{0.421}{0.374}{0.467} & \cic{white}{0.553}{0.501}{0.613}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{posSig}{+0.275}{0.004}{0.490} & \cic{posNS}{+0.124}{-0.156}{0.384} & \cic{posNS}{+0.235}{-0.027}{0.494} & \cic{posNS}{+0.151}{-0.105}{0.394} & \cic{posNS}{+0.119}{-0.162}{0.385} & \cic{posNS}{+0.140}{-0.143}{0.391}\\
+1 & \cic{posNS}{+0.083}{-0.095}{0.253} & \cic{posNS}{+0.026}{-0.130}{0.188} & \cic{posNS}{+0.108}{-0.070}{0.282} & \cic{posNS}{+0.047}{-0.121}{0.214} & \cic{posNS}{+0.084}{-0.090}{0.258} & \cic{negNS}{-0.079}{-0.262}{0.095}\\
+2 & \cic{posNS}{+0.099}{-0.015}{0.210} & \cic{posNS}{+0.099}{-0.010}{0.228} & \cic{posSig}{+0.123}{0.005}{0.245} & \cic{posNS}{+0.103}{-0.013}{0.222} & \cic{posSig}{+0.148}{0.031}{0.281} & \cic{posNS}{+0.063}{-0.047}{0.172}\\
+5 & \cic{negNS}{-0.033}{-0.106}{0.039} & \cic{posNS}{+0.044}{-0.019}{0.107} & \cic{posNS}{+0.061}{-0.013}{0.138} & \cic{posSig}{+0.128}{0.058}{0.198} & \cic{posSig}{+0.104}{0.036}{0.174} & \cic{negNS}{-0.009}{-0.076}{0.058}\\
+10 & \cic{negSig}{-0.063}{-0.111}{-0.017} & \cic{posNS}{+0.023}{-0.018}{0.064} & \cic{posSig}{+0.052}{0.006}{0.096} & \cic{posSig}{+0.076}{0.029}{0.119} & \cic{posSig}{+0.096}{0.053}{0.141} & \cic{negNS}{-0.036}{-0.084}{0.012}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Hates: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 0.112\%. Lower is better, so a negative difference favors EU.}
+\label{tab:ope-hate}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{0.020}{0.000}{0.061} & \cic{white}{0.145}{0.063}{0.250} & \cic{white}{0.117}{0.039}{0.198} & \cic{white}{0.079}{0.020}{0.155} & \cic{white}{0.154}{0.057}{0.262} & \cic{white}{0.076}{0.019}{0.135} & \cic{white}{0.122}{0.042}{0.205}\\
+1 & \cic{white}{0.080}{0.039}{0.129} & \cic{white}{0.142}{0.081}{0.206} & \cic{white}{0.087}{0.039}{0.138} & \cic{white}{0.128}{0.069}{0.195} & \cic{white}{0.133}{0.066}{0.204} & \cic{white}{0.133}{0.076}{0.196} & \cic{white}{0.111}{0.060}{0.166}\\
+2 & \cic{white}{0.089}{0.054}{0.128} & \cic{white}{0.113}{0.074}{0.151} & \cic{white}{0.083}{0.044}{0.137} & \cic{white}{0.114}{0.074}{0.159} & \cic{white}{0.096}{0.053}{0.138} & \cic{white}{0.120}{0.079}{0.168} & \cic{white}{0.124}{0.084}{0.162}\\
+5 & \cic{white}{0.086}{0.064}{0.110} & \cic{white}{0.087}{0.063}{0.111} & \cic{white}{0.103}{0.077}{0.134} & \cic{white}{0.120}{0.092}{0.154} & \cic{white}{0.088}{0.057}{0.119} & \cic{white}{0.123}{0.094}{0.153} & \cic{white}{0.108}{0.082}{0.132}\\
+10 & \cic{white}{0.096}{0.076}{0.120} & \cic{white}{0.092}{0.070}{0.111} & \cic{white}{0.098}{0.075}{0.124} & \cic{white}{0.114}{0.090}{0.138} & \cic{white}{0.098}{0.072}{0.127} & \cic{white}{0.116}{0.087}{0.146} & \cic{white}{0.088}{0.067}{0.109}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{posSig}{-0.125}{-0.234}{-0.041} & \cic{posSig}{-0.097}{-0.178}{-0.018} & \cic{posNS}{-0.059}{-0.138}{0.004} & \cic{posSig}{-0.134}{-0.245}{-0.018} & \cic{posNS}{-0.056}{-0.130}{0.021} & \cic{posSig}{-0.102}{-0.186}{-0.020}\\
+1 & \cic{posNS}{-0.062}{-0.132}{0.009} & \cic{posNS}{-0.008}{-0.074}{0.052} & \cic{posNS}{-0.048}{-0.127}{0.024} & \cic{posNS}{-0.053}{-0.133}{0.026} & \cic{posNS}{-0.053}{-0.123}{0.023} & \cic{posNS}{-0.032}{-0.100}{0.038}\\
+2 & \cic{posNS}{-0.024}{-0.073}{0.030} & \cic{negNS}{+0.006}{-0.044}{0.050} & \cic{posNS}{-0.025}{-0.075}{0.025} & \cic{posNS}{-0.006}{-0.055}{0.043} & \cic{posNS}{-0.031}{-0.077}{0.016} & \cic{posNS}{-0.035}{-0.084}{0.020}\\
+5 & \cic{posNS}{-0.001}{-0.028}{0.028} & \cic{posNS}{-0.017}{-0.045}{0.010} & \cic{posSig}{-0.034}{-0.064}{-0.006} & \cic{posNS}{-0.002}{-0.030}{0.025} & \cic{posSig}{-0.037}{-0.064}{-0.010} & \cic{posNS}{-0.022}{-0.048}{0.009}\\
+10 & \cic{negNS}{+0.005}{-0.014}{0.029} & \cic{posNS}{-0.002}{-0.023}{0.018} & \cic{posNS}{-0.018}{-0.037}{0.001} & \cic{posNS}{-0.002}{-0.023}{0.019} & \cic{posNS}{-0.020}{-0.043}{0.004} & \cic{negNS}{+0.008}{-0.011}{0.031}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Shares: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 0.032\%.}
+\label{tab:ope-share}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{0.020}{0.000}{0.060} & \cic{white}{0.041}{0.000}{0.102} & \cic{white}{0.019}{0.000}{0.058} & \cic{white}{0.040}{0.000}{0.097} & \cic{white}{0.019}{0.000}{0.057} & \cic{white}{0.019}{0.000}{0.057} & \cic{white}{0.041}{0.000}{0.100}\\
+1 & \cic{white}{0.040}{0.010}{0.080} & \cic{white}{0.020}{0.000}{0.050} & \cic{white}{0.019}{0.000}{0.040} & \cic{white}{0.039}{0.010}{0.078} & \cic{white}{0.019}{0.000}{0.040} & \cic{white}{0.029}{0.000}{0.058} & \cic{white}{0.030}{0.000}{0.061}\\
+2 & \cic{white}{0.035}{0.015}{0.060} & \cic{white}{0.020}{0.005}{0.035} & \cic{white}{0.029}{0.010}{0.049} & \cic{white}{0.050}{0.025}{0.079} & \cic{white}{0.038}{0.019}{0.062} & \cic{white}{0.029}{0.010}{0.049} & \cic{white}{0.025}{0.010}{0.040}\\
+5 & \cic{white}{0.053}{0.035}{0.073} & \cic{white}{0.021}{0.012}{0.031} & \cic{white}{0.033}{0.021}{0.047} & \cic{white}{0.047}{0.033}{0.064} & \cic{white}{0.042}{0.028}{0.059} & \cic{white}{0.021}{0.010}{0.033} & \cic{white}{0.023}{0.013}{0.034}\\
+10 & \cic{white}{0.049}{0.035}{0.065} & \cic{white}{0.026}{0.018}{0.035} & \cic{white}{0.031}{0.022}{0.042} & \cic{white}{0.045}{0.034}{0.058} & \cic{white}{0.038}{0.029}{0.049} & \cic{white}{0.025}{0.017}{0.034} & \cic{white}{0.025}{0.017}{0.034}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{negNS}{-0.021}{-0.083}{0.040} & \cic{posNS}{+0.001}{-0.040}{0.042} & \cic{negNS}{-0.019}{-0.078}{0.040} & \cic{posNS}{+0.001}{0.000}{0.003} & \cic{posNS}{+0.001}{-0.039}{0.042} & \cic{negNS}{-0.020}{-0.081}{0.040}\\
+1 & \cic{posNS}{+0.020}{-0.020}{0.060} & \cic{posNS}{+0.020}{-0.019}{0.060} & \cic{posNS}{+0.001}{-0.040}{0.050} & \cic{posNS}{+0.021}{-0.009}{0.053} & \cic{posNS}{+0.011}{-0.027}{0.059} & \cic{posNS}{+0.010}{-0.031}{0.051}\\
+2 & \cic{posNS}{+0.015}{-0.010}{0.045} & \cic{posNS}{+0.005}{-0.019}{0.031} & \cic{negNS}{-0.015}{-0.045}{0.015} & \cic{negNS}{-0.004}{-0.028}{0.022} & \cic{posNS}{+0.006}{-0.019}{0.035} & \cic{posNS}{+0.010}{-0.015}{0.044}\\
+5 & \cic{posSig}{+0.031}{0.012}{0.054} & \cic{posSig}{+0.020}{0.002}{0.039} & \cic{posNS}{+0.005}{-0.016}{0.028} & \cic{posNS}{+0.011}{-0.012}{0.033} & \cic{posSig}{+0.032}{0.012}{0.053} & \cic{posSig}{+0.030}{0.010}{0.053}\\
+10 & \cic{posSig}{+0.023}{0.007}{0.040} & \cic{posSig}{+0.017}{0.006}{0.031} & \cic{posNS}{+0.003}{-0.011}{0.018} & \cic{posNS}{+0.010}{-0.003}{0.024} & \cic{posSig}{+0.024}{0.010}{0.040} & \cic{posSig}{+0.024}{0.009}{0.040}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Comments: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 0.032\%.}
+\label{tab:ope-comment}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{0.041}{0.000}{0.100} & \cic{white}{0.104}{0.021}{0.187} & \cic{white}{0.058}{0.000}{0.118} & \cic{white}{0.040}{0.000}{0.081} & \cic{white}{0.038}{0.000}{0.079} & \cic{white}{0.057}{0.000}{0.116} & \cic{white}{0.041}{0.000}{0.099}\\
+1 & \cic{white}{0.040}{0.010}{0.080} & \cic{white}{0.071}{0.030}{0.122} & \cic{white}{0.058}{0.020}{0.098} & \cic{white}{0.029}{0.010}{0.059} & \cic{white}{0.019}{0.000}{0.039} & \cic{white}{0.029}{0.000}{0.058} & \cic{white}{0.040}{0.010}{0.080}\\
+2 & \cic{white}{0.050}{0.025}{0.079} & \cic{white}{0.044}{0.020}{0.069} & \cic{white}{0.049}{0.025}{0.074} & \cic{white}{0.030}{0.010}{0.050} & \cic{white}{0.019}{0.005}{0.034} & \cic{white}{0.024}{0.009}{0.044} & \cic{white}{0.025}{0.010}{0.045}\\
+5 & \cic{white}{0.039}{0.027}{0.054} & \cic{white}{0.054}{0.037}{0.072} & \cic{white}{0.037}{0.024}{0.052} & \cic{white}{0.028}{0.016}{0.039} & \cic{white}{0.025}{0.014}{0.036} & \cic{white}{0.013}{0.006}{0.021} & \cic{white}{0.054}{0.036}{0.073}\\
+10 & \cic{white}{0.038}{0.029}{0.049} & \cic{white}{0.049}{0.036}{0.060} & \cic{white}{0.032}{0.023}{0.042} & \cic{white}{0.022}{0.015}{0.029} & \cic{white}{0.037}{0.027}{0.048} & \cic{white}{0.016}{0.010}{0.022} & \cic{white}{0.050}{0.038}{0.062}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{negNS}{-0.063}{-0.163}{0.020} & \cic{negNS}{-0.018}{-0.097}{0.060} & \cic{posNS}{+0.001}{-0.060}{0.062} & \cic{posNS}{+0.002}{-0.058}{0.064} & \cic{negNS}{-0.017}{-0.094}{0.061} & \cic{negNS}{-0.000}{-0.063}{0.062}\\
+1 & \cic{negNS}{-0.031}{-0.090}{0.021} & \cic{negNS}{-0.018}{-0.068}{0.030} & \cic{posNS}{+0.010}{-0.030}{0.059} & \cic{posNS}{+0.021}{-0.018}{0.062} & \cic{posNS}{+0.011}{-0.028}{0.061} & \cic{negNS}{-0.001}{-0.051}{0.050}\\
+2 & \cic{posNS}{+0.005}{-0.024}{0.044} & \cic{posNS}{+0.000}{-0.033}{0.034} & \cic{posNS}{+0.020}{-0.010}{0.054} & \cic{posSig}{+0.030}{0.001}{0.064} & \cic{posNS}{+0.026}{-0.008}{0.060} & \cic{posNS}{+0.025}{-0.005}{0.059}\\
+5 & \cic{negNS}{-0.015}{-0.035}{0.006} & \cic{posNS}{+0.002}{-0.014}{0.020} & \cic{posNS}{+0.011}{-0.005}{0.029} & \cic{posNS}{+0.014}{-0.001}{0.032} & \cic{posSig}{+0.026}{0.011}{0.042} & \cic{negNS}{-0.015}{-0.036}{0.007}\\
+10 & \cic{negNS}{-0.011}{-0.025}{0.004} & \cic{posNS}{+0.006}{-0.006}{0.018} & \cic{posSig}{+0.016}{0.006}{0.028} & \cic{posNS}{+0.001}{-0.010}{0.012} & \cic{posSig}{+0.022}{0.011}{0.034} & \cic{negNS}{-0.012}{-0.026}{0.003}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Follows: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 0.021\%.}
+\label{tab:ope-follow}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{0.041}{0.000}{0.083} & \cic{white}{0.000}{0.000}{0.000} & \cic{white}{0.019}{0.000}{0.059} & \cic{white}{0.000}{0.000}{0.000} & \cic{white}{0.038}{0.000}{0.079} & \cic{white}{0.057}{0.000}{0.114} & \cic{white}{0.000}{0.000}{0.000}\\
+1 & \cic{white}{0.020}{0.000}{0.040} & \cic{white}{0.010}{0.000}{0.030} & \cic{white}{0.019}{0.000}{0.040} & \cic{white}{0.000}{0.000}{0.000} & \cic{white}{0.019}{0.000}{0.039} & \cic{white}{0.038}{0.009}{0.068} & \cic{white}{0.000}{0.000}{0.000}\\
+2 & \cic{white}{0.015}{0.000}{0.030} & \cic{white}{0.010}{0.000}{0.024} & \cic{white}{0.020}{0.005}{0.039} & \cic{white}{0.005}{0.000}{0.015} & \cic{white}{0.019}{0.005}{0.038} & \cic{white}{0.034}{0.014}{0.054} & \cic{white}{0.005}{0.000}{0.015}\\
+5 & \cic{white}{0.021}{0.012}{0.032} & \cic{white}{0.017}{0.010}{0.028} & \cic{white}{0.019}{0.010}{0.031} & \cic{white}{0.012}{0.004}{0.020} & \cic{white}{0.021}{0.011}{0.033} & \cic{white}{0.033}{0.017}{0.048} & \cic{white}{0.017}{0.009}{0.027}\\
+10 & \cic{white}{0.024}{0.016}{0.032} & \cic{white}{0.024}{0.017}{0.032} & \cic{white}{0.017}{0.011}{0.023} & \cic{white}{0.022}{0.014}{0.030} & \cic{white}{0.021}{0.014}{0.029} & \cic{white}{0.029}{0.020}{0.040} & \cic{white}{0.020}{0.014}{0.027}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{posNS}{+0.041}{0.000}{0.083} & \cic{posNS}{+0.021}{-0.039}{0.066} & \cic{posNS}{+0.041}{0.000}{0.083} & \cic{posNS}{+0.002}{-0.059}{0.062} & \cic{negNS}{-0.017}{-0.091}{0.060} & \cic{posNS}{+0.041}{0.000}{0.083}\\
+1 & \cic{posNS}{+0.010}{-0.020}{0.039} & \cic{posNS}{+0.001}{-0.029}{0.030} & \cic{posNS}{+0.020}{0.000}{0.040} & \cic{posNS}{+0.001}{-0.029}{0.030} & \cic{negNS}{-0.018}{-0.057}{0.020} & \cic{posNS}{+0.020}{0.000}{0.040}\\
+2 & \cic{posNS}{+0.005}{-0.014}{0.020} & \cic{negNS}{-0.005}{-0.029}{0.015} & \cic{posNS}{+0.010}{-0.005}{0.025} & \cic{negNS}{-0.004}{-0.024}{0.015} & \cic{negNS}{-0.019}{-0.044}{0.005} & \cic{posNS}{+0.010}{-0.005}{0.025}\\
+5 & \cic{posNS}{+0.004}{-0.010}{0.016} & \cic{posNS}{+0.002}{-0.012}{0.015} & \cic{posNS}{+0.010}{-0.002}{0.022} & \cic{posNS}{+0.000}{-0.013}{0.016} & \cic{negNS}{-0.011}{-0.030}{0.005} & \cic{posNS}{+0.004}{-0.011}{0.018}\\
+10 & \cic{posNS}{+0.000}{-0.010}{0.010} & \cic{posNS}{+0.008}{-0.001}{0.016} & \cic{posNS}{+0.003}{-0.007}{0.013} & \cic{posNS}{+0.003}{-0.006}{0.012} & \cic{negNS}{-0.005}{-0.015}{0.006} & \cic{posNS}{+0.004}{-0.006}{0.014}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Profile visits: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 0.547\%.}
+\label{tab:ope-profile}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{0.690}{0.501}{0.890} & \cic{white}{0.518}{0.351}{0.684} & \cic{white}{0.526}{0.373}{0.682} & \cic{white}{0.573}{0.404}{0.750} & \cic{white}{0.712}{0.513}{0.916} & \cic{white}{0.495}{0.345}{0.648} & \cic{white}{0.488}{0.343}{0.654}\\
+1 & \cic{white}{0.578}{0.457}{0.694} & \cic{white}{0.445}{0.335}{0.559} & \cic{white}{0.446}{0.353}{0.554} & \cic{white}{0.569}{0.455}{0.700} & \cic{white}{0.664}{0.534}{0.804} & \cic{white}{0.542}{0.427}{0.650} & \cic{white}{0.536}{0.418}{0.657}\\
+2 & \cic{white}{0.604}{0.522}{0.685} & \cic{white}{0.471}{0.389}{0.549} & \cic{white}{0.550}{0.466}{0.640} & \cic{white}{0.659}{0.564}{0.765} & \cic{white}{0.636}{0.548}{0.719} & \cic{white}{0.576}{0.492}{0.661} & \cic{white}{0.516}{0.443}{0.606}\\
+5 & \cic{white}{0.603}{0.542}{0.659} & \cic{white}{0.530}{0.478}{0.582} & \cic{white}{0.558}{0.502}{0.617} & \cic{white}{0.694}{0.636}{0.756} & \cic{white}{0.705}{0.645}{0.776} & \cic{white}{0.603}{0.545}{0.657} & \cic{white}{0.566}{0.512}{0.618}\\
+10 & \cic{white}{0.609}{0.565}{0.651} & \cic{white}{0.534}{0.496}{0.573} & \cic{white}{0.598}{0.557}{0.642} & \cic{white}{0.655}{0.613}{0.703} & \cic{white}{0.670}{0.629}{0.717} & \cic{white}{0.588}{0.544}{0.630} & \cic{white}{0.556}{0.517}{0.597}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{posNS}{+0.172}{-0.053}{0.402} & \cic{posNS}{+0.163}{-0.086}{0.414} & \cic{posNS}{+0.117}{-0.136}{0.353} & \cic{negNS}{-0.022}{-0.306}{0.235} & \cic{posNS}{+0.195}{-0.066}{0.429} & \cic{posNS}{+0.201}{-0.026}{0.439}\\
+1 & \cic{posNS}{+0.133}{-0.030}{0.293} & \cic{posNS}{+0.132}{-0.036}{0.278} & \cic{posNS}{+0.010}{-0.167}{0.165} & \cic{negNS}{-0.086}{-0.265}{0.078} & \cic{posNS}{+0.037}{-0.130}{0.198} & \cic{posNS}{+0.042}{-0.123}{0.214}\\
+2 & \cic{posSig}{+0.133}{0.023}{0.246} & \cic{posNS}{+0.055}{-0.068}{0.173} & \cic{negNS}{-0.055}{-0.176}{0.073} & \cic{negNS}{-0.031}{-0.153}{0.100} & \cic{posNS}{+0.028}{-0.088}{0.147} & \cic{posNS}{+0.088}{-0.029}{0.203}\\
+5 & \cic{posNS}{+0.072}{-0.006}{0.141} & \cic{posNS}{+0.044}{-0.038}{0.113} & \cic{negSig}{-0.091}{-0.171}{-0.019} & \cic{negSig}{-0.102}{-0.182}{-0.032} & \cic{negNS}{-0.001}{-0.073}{0.074} & \cic{posNS}{+0.036}{-0.044}{0.110}\\
+10 & \cic{posSig}{+0.075}{0.025}{0.122} & \cic{posNS}{+0.011}{-0.040}{0.055} & \cic{negSig}{-0.047}{-0.098}{-0.001} & \cic{negSig}{-0.062}{-0.112}{-0.017} & \cic{posNS}{+0.021}{-0.030}{0.071} & \cic{posSig}{+0.053}{0.003}{0.105}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Completion: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 3.09\%.}
+\label{tab:ope-completion}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{11.36}{10.55}{12.18} & \cic{white}{18.81}{17.80}{19.72} & \cic{white}{8.03}{7.42}{8.72} & \cic{white}{4.07}{3.61}{4.59} & \cic{white}{4.08}{3.62}{4.54} & \cic{white}{3.99}{3.55}{4.43} & \cic{white}{16.65}{15.73}{17.52}\\
+1 & \cic{white}{10.32}{9.75}{10.87} & \cic{white}{16.39}{15.75}{17.09} & \cic{white}{7.18}{6.76}{7.67} & \cic{white}{4.03}{3.70}{4.36} & \cic{white}{3.87}{3.57}{4.18} & \cic{white}{3.78}{3.45}{4.08} & \cic{white}{15.08}{14.43}{15.72}\\
+2 & \cic{white}{9.27}{8.90}{9.65} & \cic{white}{14.72}{14.26}{15.18} & \cic{white}{6.56}{6.28}{6.91} & \cic{white}{3.71}{3.49}{3.93} & \cic{white}{3.79}{3.58}{4.03} & \cic{white}{3.57}{3.35}{3.80} & \cic{white}{13.71}{13.28}{14.15}\\
+5 & \cic{white}{7.63}{7.39}{7.85} & \cic{white}{12.33}{12.04}{12.65} & \cic{white}{5.78}{5.59}{5.98} & \cic{white}{3.37}{3.23}{3.52} & \cic{white}{3.71}{3.55}{3.86} & \cic{white}{3.42}{3.28}{3.57} & \cic{white}{11.92}{11.62}{12.22}\\
+10 & \cic{white}{6.27}{6.10}{6.45} & \cic{white}{10.31}{10.09}{10.53} & \cic{white}{5.16}{5.01}{5.32} & \cic{white}{3.14}{3.04}{3.24} & \cic{white}{3.64}{3.51}{3.76} & \cic{white}{3.35}{3.25}{3.45} & \cic{white}{10.12}{9.91}{10.35}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{negSig}{-7.45}{-8.58}{-6.26} & \cic{posSig}{+3.33}{2.34}{4.29} & \cic{posSig}{+7.30}{6.46}{8.26} & \cic{posSig}{+7.28}{6.29}{8.26} & \cic{posSig}{+7.37}{6.48}{8.35} & \cic{negSig}{-5.28}{-6.40}{-4.10}\\
+1 & \cic{negSig}{-6.08}{-6.91}{-5.37} & \cic{posSig}{+3.13}{2.45}{3.78} & \cic{posSig}{+6.29}{5.63}{6.87} & \cic{posSig}{+6.44}{5.82}{7.06} & \cic{posSig}{+6.54}{5.90}{7.15} & \cic{negSig}{-4.77}{-5.54}{-4.01}\\
+2 & \cic{negSig}{-5.45}{-5.98}{-4.99} & \cic{posSig}{+2.71}{2.28}{3.14} & \cic{posSig}{+5.56}{5.14}{5.98} & \cic{posSig}{+5.48}{5.06}{5.90} & \cic{posSig}{+5.70}{5.33}{6.08} & \cic{negSig}{-4.44}{-4.94}{-3.95}\\
+5 & \cic{negSig}{-4.71}{-5.00}{-4.43} & \cic{posSig}{+1.85}{1.61}{2.09} & \cic{posSig}{+4.25}{4.01}{4.50} & \cic{posSig}{+3.92}{3.68}{4.14} & \cic{posSig}{+4.20}{3.98}{4.43} & \cic{negSig}{-4.29}{-4.57}{-4.03}\\
+10 & \cic{negSig}{-4.04}{-4.22}{-3.86} & \cic{posSig}{+1.11}{0.97}{1.25} & \cic{posSig}{+3.13}{2.98}{3.28} & \cic{posSig}{+2.63}{2.48}{2.78} & \cic{posSig}{+2.92}{2.77}{3.08} & \cic{negSig}{-3.85}{-4.02}{-3.67}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Long views: Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 8.04\%.}
+\label{tab:ope-longview}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{17.87}{16.91}{18.89} & \cic{white}{20.36}{19.33}{21.33} & \cic{white}{12.61}{11.82}{13.48} & \cic{white}{11.64}{10.89}{12.48} & \cic{white}{9.31}{8.61}{10.00} & \cic{white}{8.85}{8.21}{9.53} & \cic{white}{18.05}{17.12}{18.98}\\
+1 & \cic{white}{16.80}{16.10}{17.50} & \cic{white}{17.73}{17.04}{18.45} & \cic{white}{12.05}{11.48}{12.62} & \cic{white}{11.55}{11.01}{12.10} & \cic{white}{9.44}{8.96}{9.90} & \cic{white}{8.70}{8.25}{9.18} & \cic{white}{16.43}{15.75}{17.12}\\
+2 & \cic{white}{16.30}{15.82}{16.85} & \cic{white}{16.02}{15.57}{16.49} & \cic{white}{11.93}{11.53}{12.35} & \cic{white}{11.63}{11.24}{12.04} & \cic{white}{9.58}{9.20}{9.94} & \cic{white}{9.05}{8.71}{9.44} & \cic{white}{14.96}{14.50}{15.44}\\
+5 & \cic{white}{14.89}{14.54}{15.25} & \cic{white}{13.46}{13.16}{13.79} & \cic{white}{11.47}{11.21}{11.75} & \cic{white}{11.51}{11.23}{11.77} & \cic{white}{9.91}{9.64}{10.18} & \cic{white}{9.32}{9.08}{9.58} & \cic{white}{13.04}{12.74}{13.36}\\
+10 & \cic{white}{13.55}{13.26}{13.83} & \cic{white}{11.52}{11.29}{11.75} & \cic{white}{11.23}{10.99}{11.45} & \cic{white}{11.20}{10.99}{11.41} & \cic{white}{10.06}{9.85}{10.28} & \cic{white}{9.53}{9.32}{9.74} & \cic{white}{11.39}{11.16}{11.63}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{negSig}{-2.49}{-3.75}{-1.26} & \cic{posSig}{+5.26}{4.05}{6.43} & \cic{posSig}{+6.23}{5.11}{7.41} & \cic{posSig}{+8.56}{7.42}{9.75} & \cic{posSig}{+9.02}{7.87}{10.14} & \cic{negNS}{-0.18}{-1.49}{1.09}\\
+1 & \cic{negSig}{-0.92}{-1.85}{-0.09} & \cic{posSig}{+4.76}{3.97}{5.52} & \cic{posSig}{+5.25}{4.42}{6.07} & \cic{posSig}{+7.36}{6.54}{8.20} & \cic{posSig}{+8.11}{7.35}{8.88} & \cic{posNS}{+0.38}{-0.49}{1.27}\\
+2 & \cic{posNS}{+0.28}{-0.31}{0.83} & \cic{posSig}{+4.37}{3.83}{4.95} & \cic{posSig}{+4.67}{4.10}{5.23} & \cic{posSig}{+6.72}{6.21}{7.29} & \cic{posSig}{+7.24}{6.73}{7.82} & \cic{posSig}{+1.34}{0.79}{1.90}\\
+5 & \cic{posSig}{+1.43}{1.06}{1.76} & \cic{posSig}{+3.42}{3.09}{3.77} & \cic{posSig}{+3.38}{3.04}{3.72} & \cic{posSig}{+4.98}{4.65}{5.33} & \cic{posSig}{+5.57}{5.24}{5.94} & \cic{posSig}{+1.85}{1.48}{2.19}\\
+10 & \cic{posSig}{+2.03}{1.77}{2.25} & \cic{posSig}{+2.32}{2.10}{2.51} & \cic{posSig}{+2.34}{2.09}{2.56} & \cic{posSig}{+3.48}{3.24}{3.69} & \cic{posSig}{+4.02}{3.80}{4.24} & \cic{posSig}{+2.16}{1.91}{2.37}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Short views ($<2$ s): Top-$q$ rates (\%) and EU minus each baseline (percentage points) at each cutoff $q$ (\%), with 90\% confidence intervals. The rate in the randomized log is 48.92\%. Lower is better, so a negative difference favors EU.}
+\label{tab:ope-shortview}
+\setlength{\tabcolsep}{1pt}\setlength{\ciw}{50pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{Top-$q$ rate (\%)}}\\
+$q$ & EU & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{white}{38.90}{37.67}{40.08} & \cic{white}{38.97}{37.73}{40.17} & \cic{white}{41.10}{39.91}{42.20} & \cic{white}{41.44}{40.27}{42.72} & \cic{white}{48.60}{47.27}{49.65} & \cic{white}{49.77}{48.49}{50.90} & \cic{white}{41.60}{40.37}{42.83}\\
+1 & \cic{white}{39.72}{38.83}{40.57} & \cic{white}{41.51}{40.60}{42.45} & \cic{white}{41.29}{40.40}{42.22} & \cic{white}{40.94}{40.07}{41.83} & \cic{white}{47.93}{47.00}{48.72} & \cic{white}{49.85}{48.94}{50.69} & \cic{white}{42.91}{42.01}{43.81}\\
+2 & \cic{white}{39.94}{39.29}{40.56} & \cic{white}{43.10}{42.43}{43.79} & \cic{white}{41.51}{40.87}{42.16} & \cic{white}{40.44}{39.75}{41.13} & \cic{white}{47.58}{46.92}{48.18} & \cic{white}{48.94}{48.22}{49.58} & \cic{white}{43.68}{43.04}{44.38}\\
+5 & \cic{white}{41.16}{40.64}{41.69} & \cic{white}{44.17}{43.67}{44.70} & \cic{white}{41.32}{40.84}{41.79} & \cic{white}{40.51}{39.99}{40.98} & \cic{white}{46.86}{46.29}{47.35} & \cic{white}{48.27}{47.77}{48.78} & \cic{white}{44.84}{44.35}{45.37}\\
+10 & \cic{white}{41.93}{41.52}{42.41} & \cic{white}{45.57}{45.15}{46.02} & \cic{white}{41.55}{41.12}{41.99} & \cic{white}{40.84}{40.38}{41.26} & \cic{white}{46.60}{46.15}{47.02} & \cic{white}{47.64}{47.17}{48.08} & \cic{white}{45.78}{45.36}{46.23}\\
+\bottomrule
+\end{tabular*}
+
+\vspace{6pt}
+\setlength{\ciw}{58pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cccccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\emph{EU minus baseline (percentage points)}}\\
+$q$ & Compl. & D2Q & D2Q-w & WTG & DVR & PDA\\
+\midrule
+0.5 & \cic{posNS}{-0.07}{-1.66}{1.42} & \cic{posSig}{-2.19}{-3.61}{-0.57} & \cic{posSig}{-2.54}{-4.14}{-0.89} & \cic{posSig}{-9.69}{-11.14}{-7.99} & \cic{posSig}{-10.87}{-12.45}{-9.25} & \cic{posSig}{-2.69}{-4.19}{-1.10}\\
+1 & \cic{posSig}{-1.79}{-3.00}{-0.75} & \cic{posSig}{-1.57}{-2.75}{-0.39} & \cic{posSig}{-1.21}{-2.43}{-0.06} & \cic{posSig}{-8.20}{-9.29}{-7.02} & \cic{posSig}{-10.13}{-11.26}{-9.04} & \cic{posSig}{-3.19}{-4.33}{-2.08}\\
+2 & \cic{posSig}{-3.16}{-3.97}{-2.31} & \cic{posSig}{-1.57}{-2.39}{-0.79} & \cic{posNS}{-0.50}{-1.32}{0.35} & \cic{posSig}{-7.64}{-8.40}{-6.89} & \cic{posSig}{-9.00}{-9.86}{-8.13} & \cic{posSig}{-3.74}{-4.59}{-2.93}\\
+5 & \cic{posSig}{-3.01}{-3.49}{-2.50} & \cic{posNS}{-0.16}{-0.67}{0.34} & \cic{negSig}{+0.64}{0.17}{1.21} & \cic{posSig}{-5.70}{-6.22}{-5.16} & \cic{posSig}{-7.11}{-7.64}{-6.57} & \cic{posSig}{-3.68}{-4.17}{-3.17}\\
+10 & \cic{posSig}{-3.64}{-4.03}{-3.26} & \cic{negSig}{+0.39}{0.05}{0.76} & \cic{negSig}{+1.09}{0.78}{1.44} & \cic{posSig}{-4.67}{-5.06}{-4.28} & \cic{posSig}{-5.70}{-6.09}{-5.30} & \cic{posSig}{-3.85}{-4.23}{-3.45}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
